@@ -1,0 +1,11 @@
+name,unit_price,quantity,type
+Rice,250,10,normal
+Milk,180,20,perishable
+Bread,120,15,perishable
+Sugar,160,12,normal
+Butter,450,8,perishable
+Flour,140,25,normal
+Eggs,300,10,perishable
+Oil,550,7,normal
+Cheese,600,5,perishable
+Tea,800,4,normal

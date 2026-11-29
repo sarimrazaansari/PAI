@@ -1,0 +1,7 @@
+PRODUCT STOCK SUMMARY
+Total stock value: 26220.00
+
+Top three products:
+Oil: Price=550.0, Quantity=7, Value=3850.00
+Flour: Price=140.0, Quantity=25, Value=3500.00
+Tea: Price=800.0, Quantity=4, Value=3200.00
