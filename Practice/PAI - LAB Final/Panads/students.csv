@@ -1,0 +1,43 @@
+Student_ID,Full_Name,Gender,Age,City,Department,Semester,Enrollment_Date,Study_Hours_Per_Week,Attendance_Pct,Midterm_Marks,Lab_Marks,Final_Marks,CGPA,Scholarship,Tuition_Fee_PKR,Email
+25K-1001,Ali Khan,Male,21.0,Karachi,BS-CS,2,2024-08-15,2.8,75.7,19.7,7.8,31.8,2.13,No,150000,ali.khan@nu.edu.pk
+25K-1002,Sara Ahmed,Male,21.0,Lahore,bs-ai,3,2024-08-20,1.8,65.2,14.1,12.9,29.8,2.16,No,150000,sara.ahmed@nu.edu.pk
+25K-1003,Bilal Raza,Female,23.0,Karachi,BS-DS,1,2024-08-25,5.6,89.8,29.2,14.0,48.8,3.42,No,150000,bilal.raza@nu.edu.pk
+25K-1004,Ayesha Malik,Female,19.0,Lahore,BS-CS,6,2024-08-30,6.2,93.3,,20.0,42.9,3.09,No,150000,ayesha.malik@nu.edu.pk
+25K-1005,Usman Siddiqui,Female,20.0,Hyderabad,BS-AI,3,2024-09-04,1.6,74.3,18.6,11.5,24.5,2.35,No,150000,usman.siddiqui@nu.edu.pk
+25K-1006,Fatima Sheikh,Male,,Karachi,BS-AI,4,2024-09-09,5.1,78.1,27.9,14.8,33.1,3.19,No,150000,fatima.sheikh@nu.edu.pk
+25K-1007,Hamza Tariq,Female,22.0,Karachi,BS-AI,3,2024-09-14,3.1,72.1,16.9,12.9,29.2,2.43,NO,150000,hamza.tariq@nu.edu.pk
+25K-1008,Zainab Javed,Male,18.0,Islamabad,BS-SE,3,2024-09-19,6.0,80.3,30.0,15.6,50.0,3.28,Yes,75000,zainab.javed@nu.edu.pk
+25K-1009,Ahmed Farooq,Male,18.0,Karachi,BS-DS,3,2024-09-24,2.7,,21.5,10.5,29.7,2.05,Yes,75000,ahmed.farooq@nu.edu.pk
+25K-1010,Hira Ansari,Female,20.0,Karachi,BS-DS,2,2024-09-29,6.3,93.4,25.9,16.6,44.9,3.71,,150000,hira.ansari@nu.edu.pk
+25K-1011,Omar Qureshi,Female,18.0,Karachi,BS-AI,6,2024-10-04,4.2,81.8,23.4,15.2,39.2,,NO,150000,omar.qureshi@nu.edu.pk
+25K-1012,Maryam Chaudhry,Male,19.0,Karachi,BS-CS ,5,2024-10-09,8.1,98.1,30.0,17.6,46.0,3.96,No,150000,maryam.chaudhry@nu.edu.pk
+25K-1013,Hassan Baig,Male,19.0,Hyderabad,BS-SE,6,2024-10-14,2.5,69.4,18.3,10.0,35.2,2.54,No,150000,invalid_email_format
+25K-1014,Sana Mirza,Female,21.0,Rawalpindi,BS-AI,5,2024-10-19,3.9,79.4,24.4,12.4,42.7,3.04,Yes,75000,sana.mirza@nu.edu.pk
+25K-1015,Taha Zaidi,Female,23.0,Lahore,BS-AI,3,2024-10-24,2.3,66.2,22.1,12.9,,2.28,Yes,75000,taha.zaidi@nu.edu.pk
+25K-1016,Noor Hashmi,Female,22.0,Rawalpindi,BS-AI,6,2024-10-29,8.0,89.1,30.0,20.0,50.0,3.82,No,150000,noor.hashmi@nu.edu.pk
+25K-1017,Daniyal Butt,Male,18.0,Rawalpindi,BS-CS,1,2024-11-03,7.6,96.0,30.0,18.6,45.3,3.79,No,150000,daniyal.butt@nu.edu.pk
+25K-1018,Maha Iqbal,Male,18.0,Karachi,BS-CS,2,2024-11-08,3.3,75.4,23.2,13.5,43.1,2.79,No,150000,maha.iqbal@nu.edu.pk
+25K-1019,Saad Mahmood,Male,20.0,Hyderabad,BS-CS,1,2024-11-13,6.1,92.4,27.9,14.7,42.0,3.54,Yes,75000,saad.mahmood@nu.edu.pk
+25K-1020,Amna Aziz,Male,23.0,Lahore,BS-AI,3,2024-11-18,7.2,92.9,30.0,19.1,43.8,,,150000,amna.aziz@nu.edu.pk
+25K-1021,Rayan Naqvi,Male,19.0,Rawalpindi,BS-DS,3,2024-11-23,5.4,97.6,22.0,16.1,41.5,3.0,,150000,rayan.naqvi@nu.edu.pk
+25K-1022,Iqra Abbasi,Male,22.0,Hyderabad,BS-AI,3,2024-11-28,5.2,83.7,20.5,13.3,50.0,3.36,No,150000,iqra.abbasi@nu.edu.pk
+25K-1023,Zohaib Kiani,Female,,Karachi,BS-AI,5,2024-12-03,3.2,69.2,20.5,8.6,33.3,2.18,No,150000,zohaib.kiani@nu.edu.pk
+25K-1024,Laiba Rizvi,Male,19.0,Karachi,BS-CS,3,2024-12-08,2.2,72.5,14.9,8.4,24.6,2.66,No,150000,laiba.rizvi@nu.edu.pk
+25K-1025,Fahad Shah,Male,23.0,Karachi,BS-CS,3,2024-12-13,7.8,87.5,30.0,16.8,46.3,3.67,yes,75000,fahad.shah@nu.edu.pk
+25K-1026,Khadija Akhtar,Male,21.0,Karachi,BS-DS,3,2024-12-18,7.8,97.2,29.9,20.0,50.0,3.73,No,150000,khadija.akhtar@nu.edu.pk
+25K-1027,Talha Niazi,Female,20.0,Rawalpindi,BS-AI,2,2024-12-23,5.9,85.9,21.4,18.8,34.8,3.12,Yes,75000,talha.niazi@nu.edu.pk
+25K-1028,Mehwish Hussain,Male,20.0,Rawalpindi,BS-CS,5,2024-12-28,3.9,78.0,22.8,,29.9,2.75,NO,150000,mehwish.hussain@nu.edu.pk
+25K-1029,Ayan Dar,Male,18.0,Karachi,BS-CS,1,2025-01-02,3.9,78.0,20.5,12.3,44.1,3.02,yes,75000,ayan.dar@nu.edu.pk
+25K-1030,Esha Awan,Female,23.0,Lahore,BS-AI,6,2025-01-07,6.6,91.8,28.7,17.1,50.0,3.58,NO,150000,esha.awan@nu.edu.pk
+25K-1031,Mustafa Soomro,Male,22.0,Karachi,BS-DS,5,2025-01-12,7.8,90.0,28.8,18.2,50.0,3.83,No,150000,mustafa.soomro@nu.edu.pk
+25K-1032,Rida Memon,Male,21.0,Karachi,BS-AI,2,2025-01-17,7.7,,30.0,19.9,50.0,3.72,No,150000,rida.memon@nu.edu.pk
+25K-1033,Haris Lashari,Male,19.0,Karachi,BS-AI,1,2025-01-22,7.0,94.7,30.0,16.1,49.7,3.24,No,150000,haris.lashari@nu.edu.pk
+25K-1034,Alina Baloch,Male,23.0,Karachi,bs-ai,5,2025-01-27,6.0,84.3,27.4,17.7,50.0,3.11,NO,150000,alina.baloch@nu.edu.pk
+25K-1035,Shayan Yousuf,Male,23.0,Hyderabad,BS-CS ,4,2025-02-01,2.1,67.7,18.9,10.3,30.8,2.25,yes,75000,shayan.yousuf@nu.edu.pk
+25K-1036,Nimra Saleem,Female,20.0,Karachi,BS-SE,4,2025-02-06,2.6,71.5,14.7,13.1,35.5,4.95,Yes,75000,nimra.saleem@nu.edu.pk
+25K-1037,Junaid Kamran,Female,18.0,Lahore,BS-CS,5,2025-02-11,7.8,95.9,30.0,17.6,50.0,3.74,Yes,75000,junaid.kamran@nu.edu.pk
+25K-1038,Mahnoor Waheed,Female,18.0,Islamabad,BS-AI,1,2025-02-16,5.7,85.4,30.0,14.2,44.2,3.4,No,150000,mahnoor.waheed@nu.edu.pk
+25K-1039,Salman Nadeem,Male,21.0,Karachi,BS-DS,3,2025-02-21,1.6,73.8,20.1,13.9,30.0,2.29,yes,75000,salman.nadeem@nu.edu.pk
+25K-1040,Areeba Aslam,Male,20.0,Multan,BS-CS,2,2025-02-26,2.2,81.5,20.0,13.0,29.9,2.35,,150000,areeba.aslam@nu.edu.pk
+25K-1003,Bilal Raza,Female,23.0,Karachi,BS-DS,1,2024-08-25,5.6,89.8,29.2,14.0,48.8,3.42,No,150000,bilal.raza@nu.edu.pk
+25K-1018,Maha Iqbal,Male,18.0,Karachi,BS-CS,2,2024-11-08,3.3,75.4,23.2,13.5,43.1,2.79,No,150000,maha.iqbal@nu.edu.pk
