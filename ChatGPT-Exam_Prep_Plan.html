@@ -594,7 +594,7 @@
             <div class="conversation-export">
                 <p>Exported by
                 <a href="https://github.com/pionxzh/chatgpt-exporter.git">ChatGPT Exporter</a>
-                at 2026-12-16T09:55:56.424Z</p>
+                at 2026-12-17T16:37:34.837Z</p>
             </div>
             
         </div>
@@ -3465,6 +3465,1721 @@ plt.show()
 </table>
 <p dir="auto"><strong>One final observation:</strong> Your Fall 2022025 paper is not simply a syntax examination. It asks you to design working programs from requirements. Your Fall 2026 assignments make that expectation even clearer: you must understand the algorithm, implement it, calculate results and sometimes visualize them.</p>
 <p dir="auto">The codebook above gives you the core patterns for the whole syllabus. Treat it as a reference, not something to memorize line by line. The most important ability is to combine these patterns when the examiner changes the dataset or requirements.</p>
+            
+        </div>
+    </div>
+    
+</div>
+
+
+<div class="conversation-item">
+    <div class="author user">
+        <img alt="You" />
+    </div>
+    <div class="conversation-content-wrapper">
+        
+        <div class="conversation-content">
+            <p class="no-katex" dir="auto">Announcement: **Guidelines for Using Libraries in Machine Learning Implementations**\
+\
+**Dear Students,**\
+\
+I have been receiving several emails asking whether you are allowed to use **Scikit-learn** or other libraries for implementing machine learning algorithms.\
+\
+To clarify, you are expected to follow the implementation approach that we have **covered in class for each algorithm**. We have studied some algorithms by deriving and implementing them from scratch, while for others, we have focused on understanding the underlying mathematics and using Scikit-learn.\
+\
+Please follow these guidelines:\
+\
+**1. Supervised Learning**\
+\
+**A. Regression – Simple Linear Regression (SLR)**\
+\
+We have covered:\
+
+
+- Implementation of Simple Linear Regression from scratch.
+- Mathematical derivation of the Ordinary Least Squares (OLS) method.
+- Mathematical derivation of Gradient Descent.
+- Implementation of Gradient Descent from scratch.
+- Implementation of Simple Linear Regression using Scikit-learn.
+
+**B. Classification – Decision Trees**\
+\
+We have covered:\
+
+
+- The mathematical concepts and calculations behind Decision Trees.
+- Implementation of Decision Trees using Scikit-learn.
+
+**2. Unsupervised Learning**\
+\
+**A. Clustering – K-Means**\
+\
+We have covered:\
+
+
+- The mathematical concepts and working of the K-Means algorithm.
+- Implementation of K-Means from scratch.
+
+**3. Guidelines for Using Libraries**\
+\
+Please keep the following points in mind:\
+\
+1\. For algorithms that we have implemented from scratch, you are expected to follow the same approach. Do not replace the scratch implementation with a library implementation.\
+2\. For algorithms that we have implemented using Scikit-learn, you may use Scikit-learn as demonstrated in class.\
+3\. You are required to understand the mathematical concepts and working of each algorithm, regardless of the implementation approach.\
+4\. Use Matplotlib only for plotting and visualization.\
+\
+All the relevant lecture material, mathematical derivations, code, and implementation details have already been shared on Google Classroom (GCR).\
+\
+The key point is that your implementation must follow what we have taught and practiced in class. You should not independently switch between scratch implementations and library-based implementations.\
+\
+Please follow these instructions carefully.\
+\
+Thank you. &amp;#x20;
+
+
+
+give me the code of the above only if it says from scratch then from scratch, if it says scikitlearn then use that, if both then both</p>
+            
+        </div>
+    </div>
+    
+</div>
+
+
+<div class="conversation-item">
+    <div class="author assistant">
+        <svg width="41" height="41"><use xlink:href="#chatgpt" /></svg>
+    </div>
+    <div class="conversation-content-wrapper">
+        
+        <div class="conversation-content">
+            <h1 dir="auto">Machine Learning - Exam Code According to Teacher's Announcement</h1>
+<p dir="auto">We'll follow the announcement exactly. No unnecessary implementations and no switching libraries.</p>
+<p dir="auto"><strong>1. Simple Linear Regression (SLR)</strong> (Both)</p>
+<ul dir="auto">
+<li>
+<p>OLS from scratch</p>
+</li>
+<li>
+<p>Gradient Descent from scratch</p>
+</li>
+<li>
+<p>SLR using Scikit-learn</p>
+<hr />
+<p><strong>2. Decision Trees</strong> (Scikit-learn)</p>
+</li>
+<li>
+<p>Gini Impurity calculations</p>
+</li>
+<li>
+<p>Entropy and Information Gain calculations</p>
+</li>
+<li>
+<p>Decision Tree implementation using Scikit-learn</p>
+<hr />
+<p><strong>3. K-Means Clustering</strong> (From scratch)</p>
+</li>
+<li>
+<p>Distance calculation</p>
+</li>
+<li>
+<p>Cluster assignment</p>
+</li>
+<li>
+<p>Centroid updates</p>
+</li>
+<li>
+<p>Convergence</p>
+</li>
+<li>
+<p>Visualization using Matplotlib</p>
+</li>
+</ul>
+<hr />
+<h1 dir="auto">1. Simple Linear Regression</h1>
+<h2 dir="auto">A. OLS - From scratch</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import numpy as np
+
+X = np.array([1, 2, 3, 4, 5], dtype=float)
+y = np.array([3, 5, 7, 9, 11], dtype=float)
+
+# Calculate means
+xMean = np.mean(X)
+yMean = np.mean(y)
+
+# Calculate slope (m)
+numerator = np.sum((X - xMean) * (y - yMean))
+
+denominator = np.sum((X - xMean) ** 2)
+
+m = numerator / denominator
+
+# Calculate intercept (b)
+b = yMean - m * xMean
+
+# Predictions
+yPred = m * X + b
+
+# Errors
+errors = y - yPred
+
+# Evaluation metrics
+mae = np.mean(np.abs(errors))
+mse = np.mean(errors ** 2)
+rmse = np.sqrt(mse)
+
+ssRes = np.sum(errors ** 2)
+ssTotal = np.sum((y - yMean) ** 2)
+
+r2 = 1 - (ssRes / ssTotal)
+
+print(&quot;Slope:&quot;, m)
+print(&quot;Intercept:&quot;, b)
+print(&quot;Predictions:&quot;, yPred)
+
+print(&quot;MAE:&quot;, mae)
+print(&quot;MSE:&quot;, mse)
+print(&quot;RMSE:&quot;, rmse)
+print(&quot;R2:&quot;, r2)
+</code></pre>
+<h2 dir="auto">B. Gradient Descent - From scratch</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import numpy as np
+
+X = np.array([1, 2, 3, 4, 5], dtype=float)
+y = np.array([3, 5, 7, 9, 11], dtype=float)
+
+def gradientDescent(X, y, learningRate, epochs):
+
+    m = 0
+    b = 0
+
+    n = len(X)
+
+    lossHistory = []
+
+    for epoch in range(epochs):
+
+        # Predictions
+        yPred = m * X + b
+
+        # Loss
+        loss = np.mean((y - yPred) ** 2)
+
+        lossHistory.append(loss)
+
+        # Gradients
+        dm = (-2/n) * np.sum(X * (y - yPred))
+
+        db = (-2/n) * np.sum(y - yPred)
+
+        # Update parameters
+        m = m - learningRate * dm
+
+        b = b - learningRate * db
+
+    return m, b, lossHistory
+
+m, b, lossHistory = gradientDescent(
+    X,
+    y,
+    learningRate=0.01,
+    epochs=1000
+)
+
+yPred = m * X + b
+
+print(&quot;Slope:&quot;, m)
+print(&quot;Intercept:&quot;, b)
+print(&quot;Predictions:&quot;, yPred)
+print(&quot;Final Loss:&quot;, lossHistory[-1])
+</code></pre>
+<h2 dir="auto">C. Simple Linear Regression - Scikit-learn</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import numpy as np
+from sklearn.linear_model import LinearRegression
+
+X = np.array([1, 2, 3, 4, 5]).reshape(-1, 1)
+
+y = np.array([3, 5, 7, 9, 11])
+
+# Create model
+model = LinearRegression()
+
+# Train model
+model.fit(X, y)
+
+# Predictions
+yPred = model.predict(X)
+
+# Parameters
+print(&quot;Slope:&quot;, model.coef_[0])
+
+print(&quot;Intercept:&quot;, model.intercept_)
+
+print(&quot;Predictions:&quot;, yPred)
+
+# R2 score
+print(&quot;R2:&quot;, model.score(X, y))
+</code></pre>
+<h2 dir="auto">D. SLR visualization - Matplotlib</h2>
+<p dir="auto">Use this with either OLS, Gradient Descent or Scikit-learn predictions.</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import matplotlib.pyplot as plt
+
+plt.scatter(X.flatten(), y, label=&quot;Actual Data&quot;)
+
+plt.plot(
+    X.flatten(),
+    yPred,
+    color=&quot;red&quot;,
+    label=&quot;Regression Line&quot;
+)
+
+plt.xlabel(&quot;X&quot;)
+plt.ylabel(&quot;Y&quot;)
+
+plt.title(&quot;Simple Linear Regression&quot;)
+
+plt.legend()
+
+plt.show()
+</code></pre>
+<hr />
+<h1 dir="auto">2. Decision Trees</h1>
+<p dir="auto">(Implementation using Scikit-learn)</p>
+<p dir="auto">According to your teacher:</p>
+<ul dir="auto">
+<li>Gini Impurity: calculate manually.</li>
+<li>Entropy: calculate manually.</li>
+<li>Information Gain: calculate manually.</li>
+<li>Actual Decision Tree model: use Scikit-learn.</li>
+</ul>
+<h2 dir="auto">A. Gini Impurity - Manual calculation</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+def calculateGini(labels):
+
+    total = len(labels)
+
+    counts = {}
+
+    for label in labels:
+
+        counts[label] = counts.get(label, 0) + 1
+
+    gini = 1
+
+    for count in counts.values():
+
+        probability = count / total
+
+        gini -= probability ** 2
+
+    return gini
+
+labels = [&quot;Yes&quot;, &quot;Yes&quot;, &quot;Yes&quot;, &quot;No&quot;, &quot;No&quot;, &quot;No&quot;]
+
+print(&quot;Gini:&quot;, calculateGini(labels))
+</code></pre>
+<h2 dir="auto">B. Weighted Gini - Manual calculation</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+def weightedGini(groups):
+
+    total = sum(len(group) for group in groups)
+
+    result = 0
+
+    for group in groups:
+
+        weight = len(group) / total
+
+        result += weight * calculateGini(group)
+
+    return result
+
+parent = [&quot;Yes&quot;, &quot;Yes&quot;, &quot;Yes&quot;, &quot;No&quot;, &quot;No&quot;, &quot;No&quot;]
+
+left = [&quot;Yes&quot;, &quot;Yes&quot;, &quot;Yes&quot;]
+
+right = [&quot;No&quot;, &quot;No&quot;, &quot;No&quot;]
+
+print(&quot;Parent Gini:&quot;, calculateGini(parent))
+
+print(&quot;Weighted Gini:&quot;, weightedGini([left, right]))
+</code></pre>
+<h2 dir="auto">C. Entropy - Manual calculation</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import math
+
+def calculateEntropy(labels):
+
+    total = len(labels)
+
+    counts = {}
+
+    for label in labels:
+
+        counts[label] = counts.get(label, 0) + 1
+
+    entropy = 0
+
+    for count in counts.values():
+
+        probability = count / total
+
+        entropy -= probability * math.log2(probability)
+
+    return entropy
+
+labels = [&quot;Yes&quot;, &quot;Yes&quot;, &quot;Yes&quot;, &quot;No&quot;, &quot;No&quot;, &quot;No&quot;]
+
+print(&quot;Entropy:&quot;, calculateEntropy(labels))
+</code></pre>
+<h2 dir="auto">D. Information Gain - Manual calculation</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+def calculateInformationGain(parent, groups):
+
+    parentEntropy = calculateEntropy(parent)
+
+    total = len(parent)
+
+    weightedEntropy = 0
+
+    for group in groups:
+
+        weight = len(group) / total
+
+        weightedEntropy += (
+            weight * calculateEntropy(group)
+        )
+
+    return parentEntropy - weightedEntropy
+
+parent = [&quot;Yes&quot;, &quot;Yes&quot;, &quot;Yes&quot;, &quot;No&quot;, &quot;No&quot;, &quot;No&quot;]
+
+group1 = [&quot;Yes&quot;, &quot;Yes&quot;, &quot;Yes&quot;]
+
+group2 = [&quot;No&quot;, &quot;No&quot;, &quot;No&quot;]
+
+gain = calculateInformationGain(
+    parent,
+    [group1, group2]
+)
+
+print(&quot;Information Gain:&quot;, gain)
+</code></pre>
+<h2 dir="auto">E. Decision Tree - Scikit-learn implementation</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import pandas as pd
+
+from sklearn.tree import DecisionTreeClassifier
+from sklearn.model_selection import train_test_split
+
+# Dataset
+data = {
+    &quot;StudyHours&quot;: [1, 2, 3, 4, 5, 6, 7, 8, 2, 5],
+    &quot;Attendance&quot;: [40, 50, 55, 60, 70, 75, 80, 90, 45, 85],
+    &quot;Result&quot;: [
+        &quot;Fail&quot;, &quot;Fail&quot;, &quot;Fail&quot;, &quot;Pass&quot;, &quot;Pass&quot;,
+        &quot;Pass&quot;, &quot;Pass&quot;, &quot;Pass&quot;, &quot;Fail&quot;, &quot;Pass&quot;
+    ]
+}
+
+df = pd.DataFrame(data)
+
+# Features
+X = df[[&quot;StudyHours&quot;, &quot;Attendance&quot;]]
+
+# Target
+y = df[&quot;Result&quot;]
+
+# Split data
+X_train, X_test, y_train, y_test = train_test_split(
+    X,
+    y,
+    test_size=0.2,
+    random_state=42
+)
+
+# Create model
+model = DecisionTreeClassifier(
+    criterion=&quot;gini&quot;,
+    max_depth=3,
+    random_state=42
+)
+
+# Train
+model.fit(X_train, y_train)
+
+# Predict
+yPred = model.predict(X_test)
+
+print(&quot;Actual:&quot;, list(y_test))
+
+print(&quot;Predicted:&quot;, yPred)
+
+# Accuracy
+accuracy = np.mean(yPred == y_test) * 100
+
+print(&quot;Accuracy:&quot;, accuracy)
+
+# Predict a new student
+newStudent = pd.DataFrame({
+    &quot;StudyHours&quot;: [6],
+    &quot;Attendance&quot;: [80]
+})
+
+prediction = model.predict(newStudent)
+
+print(&quot;New Student Result:&quot;, prediction[0])
+</code></pre>
+<h2 dir="auto">F. Decision Tree using Entropy</h2>
+<p dir="auto">The implementation remains Scikit-learn. Only the splitting criterion changes.</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+from sklearn.tree import DecisionTreeClassifier
+
+model = DecisionTreeClassifier(
+    criterion=&quot;entropy&quot;,
+    max_depth=3,
+    random_state=42
+)
+
+model.fit(X_train, y_train)
+
+yPred = model.predict(X_test)
+
+accuracy = np.mean(yPred == y_test) * 100
+
+print(&quot;Predictions:&quot;, yPred)
+
+print(&quot;Accuracy:&quot;, accuracy)
+</code></pre>
+<p dir="auto"><strong>Important parameters:</strong></p>
+<table dir="auto">
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="ltr">criterion=&quot;gini&quot;</code></td>
+<td>Uses Gini Impurity</td>
+</tr>
+<tr>
+<td><code dir="ltr">criterion=&quot;entropy&quot;</code></td>
+<td>Uses Entropy</td>
+</tr>
+<tr>
+<td><code dir="ltr">max_depth=3</code></td>
+<td>Limits tree depth</td>
+</tr>
+<tr>
+<td><code dir="ltr">min_samples_split=2</code></td>
+<td>Minimum samples required to split</td>
+</tr>
+<tr>
+<td><code dir="ltr">min_samples_leaf=1</code></td>
+<td>Minimum samples in a leaf</td>
+</tr>
+<tr>
+<td><code dir="ltr">random_state=42</code></td>
+<td>Reproducible results</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 dir="auto">3. K-Means Clustering</h1>
+<p dir="auto">(Entire algorithm from scratch)</p>
+<p dir="auto">No <code dir="ltr">sklearn.cluster.KMeans</code>.</p>
+<p dir="auto">We'll use NumPy for calculations and Matplotlib for visualization.</p>
+<h2 dir="auto">A. Complete K-Means implementation</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Dataset
+points = np.array([
+    [2, 1],
+    [2, 3],
+    [5, 2],
+    [8, 7],
+    [9, 9],
+    [10, 8]
+], dtype=float)
+
+# Initial centroids
+centroids = np.array([
+    [2, 1],
+    [10, 8]
+], dtype=float)
+
+def calculateDistance(point, centroid):
+
+    return np.sqrt(
+        np.sum((point - centroid) ** 2)
+    )
+
+while True:
+
+    oldCentroids = centroids.copy()
+
+    clusters = [[] for i in range(len(centroids))]
+
+    # STEP 1: Assign points
+    for point in points:
+
+        distances = []
+
+        for centroid in centroids:
+
+            distances.append(
+                calculateDistance(point, centroid)
+            )
+
+        nearestIndex = np.argmin(distances)
+
+        clusters[nearestIndex].append(point)
+
+    # STEP 2: Update centroids
+    for i in range(len(clusters)):
+
+        if len(clusters[i]) &gt; 0:
+
+            centroids[i] = np.mean(
+                clusters[i],
+                axis=0
+            )
+
+    # STEP 3: Display results
+    print(&quot;\nClusters:&quot;, clusters)
+
+    print(&quot;New Centroids:&quot;, centroids)
+
+    # STEP 4: Check convergence
+    if np.allclose(oldCentroids, centroids):
+
+        break
+
+print(&quot;\nFinal Centroids:&quot;, centroids)
+
+# STEP 5: Visualization
+for i in range(len(clusters)):
+
+    clusterPoints = np.array(clusters[i])
+
+    if len(clusterPoints) &gt; 0:
+
+        plt.scatter(
+            clusterPoints[:, 0],
+            clusterPoints[:, 1],
+            label=f&quot;Cluster {i+1}&quot;
+        )
+
+plt.scatter(
+    centroids[:, 0],
+    centroids[:, 1],
+    marker=&quot;X&quot;,
+    color=&quot;black&quot;,
+    s=200,
+    label=&quot;Centroids&quot;
+)
+
+plt.xlabel(&quot;X&quot;)
+plt.ylabel(&quot;Y&quot;)
+
+plt.title(&quot;K-Means Clustering&quot;)
+
+plt.legend()
+
+plt.show()
+</code></pre>
+<h2 dir="auto">B. K-Means using a function</h2>
+<p dir="auto">This version is easier to reuse when the examiner gives a different dataset or different initial centroids.</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import numpy as np
+
+def kMeans(points, centroids):
+
+    centroids = np.array(centroids, dtype=float)
+
+    while True:
+
+        oldCentroids = centroids.copy()
+
+        clusters = [[] for i in range(len(centroids))]
+
+        # Assignment
+        for point in points:
+
+            distances = [
+                np.sum((point - centroid) ** 2)
+                for centroid in centroids
+            ]
+
+            index = np.argmin(distances)
+
+            clusters[index].append(point)
+
+        # Update
+        for i in range(len(clusters)):
+
+            if len(clusters[i]) &gt; 0:
+
+                centroids[i] = np.mean(
+                    clusters[i],
+                    axis=0
+                )
+
+        # Convergence
+        if np.allclose(oldCentroids, centroids):
+
+            break
+
+    return clusters, centroids
+
+points = np.array([
+    [2, 1],
+    [2, 3],
+    [5, 2],
+    [8, 7],
+    [9, 9],
+    [10, 8]
+], dtype=float)
+
+initialCentroids = [
+    [2, 1],
+    [10, 8]
+]
+
+clusters, finalCentroids = kMeans(
+    points,
+    initialCentroids
+)
+
+print(&quot;Clusters:&quot;, clusters)
+
+print(&quot;Final Centroids:&quot;, finalCentroids)
+</code></pre>
+<hr />
+<h1 dir="auto">4. Quick library rules for the exam</h1>
+<table dir="auto">
+<thead>
+<tr>
+<th>Algorithm / task</th>
+<th>Allowed implementation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OLS</td>
+<td>NumPy / scratch</td>
+</tr>
+<tr>
+<td>Gradient Descent</td>
+<td>NumPy / scratch</td>
+</tr>
+<tr>
+<td>Simple Linear Regression</td>
+<td>Scikit-learn</td>
+</tr>
+<tr>
+<td>Gini calculations</td>
+<td>Scratch</td>
+</tr>
+<tr>
+<td>Entropy calculations</td>
+<td>Scratch</td>
+</tr>
+<tr>
+<td>Information Gain</td>
+<td>Scratch</td>
+</tr>
+<tr>
+<td>Decision Tree classifier</td>
+<td>Scikit-learn</td>
+</tr>
+<tr>
+<td>K-Means</td>
+<td>NumPy / scratch</td>
+</tr>
+<tr>
+<td>Graphs and visualization</td>
+<td>Matplotlib</td>
+</tr>
+</tbody>
+</table>
+<p dir="auto"><strong>Remember these imports:</strong></p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import math
+
+from sklearn.linear_model import LinearRegression
+from sklearn.tree import DecisionTreeClassifier
+from sklearn.model_selection import train_test_split
+</code></pre>
+<p dir="auto">This is the implementation scope established by your teacher's announcement. I have deliberately not included Scikit-learn K-Means or a manually constructed Decision Tree classifier.</p>
+            
+        </div>
+    </div>
+    
+</div>
+
+
+<div class="conversation-item">
+    <div class="author user">
+        <img alt="You" />
+    </div>
+    <div class="conversation-content-wrapper">
+        
+        <div class="conversation-content">
+            <p class="no-katex" dir="auto">also give me import libraries to learn like matplotlib.pyplt that are in my syllabus 
+Ans give me all fromula so far that maybe utilized in ML code</p>
+            
+        </div>
+    </div>
+    
+</div>
+
+
+<div class="conversation-item">
+    <div class="author assistant">
+        <svg width="41" height="41"><use xlink:href="#chatgpt" /></svg>
+    </div>
+    <div class="conversation-content-wrapper">
+        
+        <div class="conversation-content">
+            <h1 dir="auto">1. All Python libraries and imports in your PAI syllabus</h1>
+<p dir="auto">These are the imports you should recognize, memorize and understand. I've separated standard Python libraries, data science libraries and Scikit-learn modules.</p>
+<h2 dir="auto">A. Core Python libraries</h2>
+<table dir="auto">
+<thead>
+<tr>
+<th>Import</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="ltr">import os</code></td>
+<td>Environment variables, paths, directories</td>
+</tr>
+<tr>
+<td><code dir="ltr">import json</code></td>
+<td>Reading and writing JSON</td>
+</tr>
+<tr>
+<td><code dir="ltr">import csv</code></td>
+<td>Reading and writing CSV</td>
+</tr>
+<tr>
+<td><code dir="ltr">import math</code></td>
+<td>Mathematical functions</td>
+</tr>
+<tr>
+<td><code dir="ltr">import requests</code></td>
+<td>Sending HTTP/API requests</td>
+</tr>
+<tr>
+<td><code dir="ltr">from dotenv import load_dotenv</code></td>
+<td>Loading environment variables from <code dir="ltr">.env</code></td>
+</tr>
+</tbody>
+</table>
+<p dir="auto">Examples:</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import os
+import json
+import csv
+import math
+import requests
+
+from dotenv import load_dotenv
+
+load_dotenv()
+
+# Environment variable
+apiKey = os.getenv(&quot;API_KEY&quot;)
+
+# Math
+print(math.sqrt(25))
+print(math.log2(8))
+
+# JSON
+data = {&quot;name&quot;: &quot;Ali&quot;, &quot;age&quot;: 20}
+
+jsonString = json.dumps(data)
+
+loadedData = json.loads(jsonString)
+
+# CSV
+with open(&quot;data.csv&quot;, &quot;r&quot;) as file:
+    reader = csv.reader(file)
+
+    for row in reader:
+        print(row)
+
+# API
+response = requests.get(&quot;https://example.com&quot;)
+
+print(response.status_code)
+</code></pre>
+<h2 dir="auto">B. NumPy</h2>
+<p dir="auto">(Core syllabus library)</p>
+<p dir="auto">Import:</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">import numpy as np
+</code></pre>
+<table dir="auto">
+<thead>
+<tr>
+<th>Function</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="ltr">np.array()</code></td>
+<td>Create an array</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.zeros()</code></td>
+<td>Array of zeros</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.ones()</code></td>
+<td>Array of ones</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.eye()</code></td>
+<td>Identity matrix</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.arange()</code></td>
+<td>Generate a range</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.linspace()</code></td>
+<td>Generate evenly spaced values</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.reshape()</code></td>
+<td>Change dimensions</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.flatten()</code></td>
+<td>Flatten an array</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.mean()</code></td>
+<td>Mean</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.median()</code></td>
+<td>Median</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.std()</code></td>
+<td>Standard deviation</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.var()</code></td>
+<td>Variance</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.sum()</code></td>
+<td>Sum</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.min()</code></td>
+<td>Minimum</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.max()</code></td>
+<td>Maximum</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.argmax()</code></td>
+<td>Index of maximum</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.argmin()</code></td>
+<td>Index of minimum</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.sqrt()</code></td>
+<td>Square root</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.abs()</code></td>
+<td>Absolute value</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.dot()</code></td>
+<td>Dot product</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.transpose()</code></td>
+<td>Transpose</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.unique()</code></td>
+<td>Unique values</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.isnan()</code></td>
+<td>Detect NaN</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.nanmean()</code></td>
+<td>Mean ignoring NaN</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.where()</code></td>
+<td>Conditional selection</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.concatenate()</code></td>
+<td>Join arrays</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.vstack()</code></td>
+<td>Vertical stacking</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.hstack()</code></td>
+<td>Horizontal stacking</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.allclose()</code></td>
+<td>Check approximate equality</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.random.seed()</code></td>
+<td>Set random seed</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.random.rand()</code></td>
+<td>Random values</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.random.randint()</code></td>
+<td>Random integers</td>
+</tr>
+</tbody>
+</table>
+<p dir="auto">Example:</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">import numpy as np
+
+arr = np.array([10, 20, 30, 40])
+
+print(np.mean(arr))
+print(np.std(arr))
+print(np.max(arr))
+print(np.argmax(arr))
+</code></pre>
+<p dir="auto"><strong>Important: <code dir="ltr">axis</code></strong></p>
+<table dir="auto">
+<thead>
+<tr>
+<th>Code</th>
+<th>Operation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="ltr">axis=0</code></td>
+<td>Column-wise operation</td>
+</tr>
+<tr>
+<td><code dir="ltr">axis=1</code></td>
+<td>Row-wise operation</td>
+</tr>
+</tbody>
+</table>
+<p dir="auto">For example:</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">matrix = np.array([
+    [1, 2, 3],
+    [4, 5, 6]
+])
+
+print(np.sum(matrix, axis=0))  # [5, 7, 9]
+print(np.sum(matrix, axis=1))  # [6, 15]
+</code></pre>
+<h2 dir="auto">C. Pandas</h2>
+<p dir="auto">(Core syllabus library)</p>
+<p dir="auto">Import:</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">import pandas as pd
+</code></pre>
+<table dir="auto">
+<thead>
+<tr>
+<th>Function</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="ltr">pd.Series()</code></td>
+<td>Create Series</td>
+</tr>
+<tr>
+<td><code dir="ltr">pd.DataFrame()</code></td>
+<td>Create DataFrame</td>
+</tr>
+<tr>
+<td><code dir="ltr">pd.read_csv()</code></td>
+<td>Read CSV</td>
+</tr>
+<tr>
+<td><code dir="ltr">pd.read_json()</code></td>
+<td>Read JSON</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.to_csv()</code></td>
+<td>Export CSV</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.to_json()</code></td>
+<td>Export JSON</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.head()</code></td>
+<td>First five rows</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.tail()</code></td>
+<td>Last five rows</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.info()</code></td>
+<td>Dataset information</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.describe()</code></td>
+<td>Statistical summary</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.shape</code></td>
+<td>Rows and columns</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.columns</code></td>
+<td>Column names</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.dtypes</code></td>
+<td>Data types</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.isnull()</code></td>
+<td>Detect missing values</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.isnull().sum()</code></td>
+<td>Count missing values</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.dropna()</code></td>
+<td>Remove missing rows</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.fillna()</code></td>
+<td>Fill missing values</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.drop_duplicates()</code></td>
+<td>Remove duplicates</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.drop()</code></td>
+<td>Delete rows/columns</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.sort_values()</code></td>
+<td>Sort data</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.groupby()</code></td>
+<td>Group records</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.agg()</code></td>
+<td>Aggregation</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.merge()</code></td>
+<td>Merge DataFrames</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.join()</code></td>
+<td>Join DataFrames</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.apply()</code></td>
+<td>Apply function</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.value_counts()</code></td>
+<td>Frequency counts</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.nunique()</code></td>
+<td>Number of unique values</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.loc[]</code></td>
+<td>Label-based selection</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.iloc[]</code></td>
+<td>Position-based selection</td>
+</tr>
+<tr>
+<td><code dir="ltr">pd.cut()</code></td>
+<td>Divide continuous values into bins</td>
+</tr>
+<tr>
+<td><code dir="ltr">pd.concat()</code></td>
+<td>Combine DataFrames</td>
+</tr>
+</tbody>
+</table>
+<p dir="auto">Example:</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">import pandas as pd
+
+df = pd.read_csv(&quot;students.csv&quot;)
+
+print(df.head())
+
+print(df.describe())
+
+print(df.isnull().sum())
+
+df[&quot;marks&quot;] = df[&quot;marks&quot;].fillna(
+    df[&quot;marks&quot;].mean()
+)
+
+result = df.groupby(&quot;department&quot;)[&quot;marks&quot;].mean()
+
+print(result)
+</code></pre>
+<h2 dir="auto">D. Matplotlib</h2>
+<p dir="auto">(Core syllabus library)</p>
+<p dir="auto">Import:</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">import matplotlib.pyplot as plt
+</code></pre>
+<p dir="auto">Remember: <code dir="ltr">pyplot</code> is imported as <code dir="ltr">plt</code>, not <code dir="ltr">pyplt</code>.</p>
+<table dir="auto">
+<thead>
+<tr>
+<th>Function</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="ltr">plt.figure()</code></td>
+<td>Create figure</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.plot()</code></td>
+<td>Line plot</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.bar()</code></td>
+<td>Bar chart</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.barh()</code></td>
+<td>Horizontal bar chart</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.scatter()</code></td>
+<td>Scatter plot</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.hist()</code></td>
+<td>Histogram</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.pie()</code></td>
+<td>Pie chart</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.boxplot()</code></td>
+<td>Box plot</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.subplots()</code></td>
+<td>Multiple subplots</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.subplot()</code></td>
+<td>Select subplot</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.title()</code></td>
+<td>Add title</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.xlabel()</code></td>
+<td>X-axis label</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.ylabel()</code></td>
+<td>Y-axis label</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.legend()</code></td>
+<td>Show legend</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.grid()</code></td>
+<td>Grid lines</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.xlim()</code></td>
+<td>X-axis limits</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.ylim()</code></td>
+<td>Y-axis limits</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.xticks()</code></td>
+<td>X-axis ticks</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.yticks()</code></td>
+<td>Y-axis ticks</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.colorbar()</code></td>
+<td>Color scale</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.tight_layout()</code></td>
+<td>Adjust spacing</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.savefig()</code></td>
+<td>Save figure</td>
+</tr>
+<tr>
+<td><code dir="ltr">plt.show()</code></td>
+<td>Display plot</td>
+</tr>
+</tbody>
+</table>
+<p dir="auto">Example:</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">import matplotlib.pyplot as plt
+
+x = [1, 2, 3, 4]
+y = [10, 20, 15, 30]
+
+plt.plot(x, y, marker=&quot;o&quot;)
+
+plt.title(&quot;My Graph&quot;)
+plt.xlabel(&quot;X&quot;)
+plt.ylabel(&quot;Y&quot;)
+
+plt.legend([&quot;Data&quot;])
+
+plt.grid(True)
+
+plt.show()
+</code></pre>
+<h2 dir="auto">E. Scikit-learn</h2>
+<p dir="auto">(Core ML library)</p>
+<p dir="auto">These are the imports relevant to your teacher's announcement.</p>
+<table dir="auto">
+<thead>
+<tr>
+<th>Import</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="ltr">from sklearn.linear_model import LinearRegression</code></td>
+<td>Simple Linear Regression</td>
+</tr>
+<tr>
+<td><code dir="ltr">from sklearn.model_selection import train_test_split</code></td>
+<td>Split dataset</td>
+</tr>
+<tr>
+<td><code dir="ltr">from sklearn.tree import DecisionTreeClassifier</code></td>
+<td>Decision Tree classification</td>
+</tr>
+<tr>
+<td><code dir="ltr">from sklearn.metrics import accuracy_score</code></td>
+<td>Classification accuracy</td>
+</tr>
+<tr>
+<td><code dir="ltr">from sklearn.metrics import confusion_matrix</code></td>
+<td>Confusion matrix</td>
+</tr>
+<tr>
+<td><code dir="ltr">from sklearn.metrics import mean_absolute_error</code></td>
+<td>MAE</td>
+</tr>
+<tr>
+<td><code dir="ltr">from sklearn.metrics import mean_squared_error</code></td>
+<td>MSE</td>
+</tr>
+<tr>
+<td><code dir="ltr">from sklearn.metrics import r2_score</code></td>
+<td>R²</td>
+</tr>
+<tr>
+<td><code dir="ltr">from sklearn.preprocessing import StandardScaler</code></td>
+<td>Standardization</td>
+</tr>
+<tr>
+<td><code dir="ltr">from sklearn.preprocessing import MinMaxScaler</code></td>
+<td>Min-Max scaling</td>
+</tr>
+</tbody>
+</table>
+<p dir="auto">The last two are useful supporting tools if they were covered in your lectures; the announcement does not explicitly require them.</p>
+<h3 dir="auto">Master import block</h3>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+# Core Python
+import os
+import json
+import csv
+import math
+import requests
+
+from dotenv import load_dotenv
+
+# NumPy
+import numpy as np
+
+# Pandas
+import pandas as pd
+
+# Matplotlib
+import matplotlib.pyplot as plt
+
+# Scikit-learn: Regression
+from sklearn.linear_model import LinearRegression
+
+# Scikit-learn: Decision Trees
+from sklearn.tree import DecisionTreeClassifier
+
+# Scikit-learn: Dataset splitting
+from sklearn.model_selection import train_test_split
+
+# Scikit-learn: Evaluation
+from sklearn.metrics import (
+    accuracy_score,
+    confusion_matrix,
+    mean_absolute_error,
+    mean_squared_error,
+    r2_score
+)
+</code></pre>
+<hr />
+<h1 dir="auto">2. Complete ML formula sheet</h1>
+<p dir="auto">These are the formulas relevant to your SLR, Decision Trees and K-Means syllabus.</p>
+<h2 dir="auto">A. Statistics and data preprocessing</h2>
+<h3 dir="auto">1. Mean (Average)</h3>
+<p dir="auto">\[
+\bar{x}=\frac{\sum_{i=1}^{n}x_i}{n}
+\]</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">mean = np.mean(data)
+</code></pre>
+<h3 dir="auto">2. Variance</h3>
+<p dir="auto">Population variance:</p>
+<p dir="auto">\[
+\sigma^2=\frac{\sum_{i=1}^{n}(x_i-\mu)^2}{n}
+\]</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">variance = np.var(data)
+</code></pre>
+<h3 dir="auto">3. Standard Deviation</h3>
+<p dir="auto">\[
+\sigma=\sqrt{\frac{\sum(x_i-\mu)^2}{n}}
+\]</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">std = np.std(data)
+</code></pre>
+<h3 dir="auto">4. Min-Max Normalization</h3>
+<p dir="auto">\[
+X_{norm}=\frac{X-X_{min}}{X_{max}-X_{min}}
+\]</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">normalized = (X - X.min()) / (X.max() - X.min())
+</code></pre>
+<p dir="auto">Result generally lies between 0 and 1.</p>
+<h3 dir="auto">5. Standardization (Z-score)</h3>
+<p dir="auto">\[
+Z=\frac{X-\mu}{\sigma}
+\]</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">standardized = (X - np.mean(X)) / np.std(X)
+</code></pre>
+<p dir="auto">Result has mean approximately 0 and standard deviation 1.</p>
+<hr />
+<h2 dir="auto">B. Simple Linear Regression</h2>
+<h3 dir="auto">1. Regression equation</h3>
+<p dir="auto">\[
+\boxed{\hat{y}=mx+b}
+\]</p>
+<ul dir="auto">
+<li>\(m\): slope</li>
+<li>\(b\): intercept</li>
+<li>\(x\): input</li>
+<li>\(\hat y\): predicted output</li>
+</ul>
+<h3 dir="auto">2. Slope (OLS)</h3>
+<p dir="auto">\[
+\boxed{
+m=\frac{\sum(x_i-\bar{x})(y_i-\bar{y})}
+{\sum(x_i-\bar{x})^2}
+}
+\]</p>
+<h3 dir="auto">3. Intercept (OLS)</h3>
+<p dir="auto">\[
+\boxed{b=\bar{y}-m\bar{x}}
+\]</p>
+<h3 dir="auto">4. Prediction</h3>
+<p dir="auto">\[
+\hat{y}=mx+b
+\]</p>
+<h3 dir="auto">5. Residual / Error</h3>
+<p dir="auto">\[
+e_i=y_i-\hat{y}_i
+\]</p>
+<p dir="auto">Actual minus predicted.</p>
+<h3 dir="auto">6. Sum of Squared Errors (SSE)</h3>
+<p dir="auto">\[
+SSE=\sum_{i=1}^{n}(y_i-\hat y_i)^2
+\]</p>
+<h3 dir="auto">7. Mean Squared Error (MSE)</h3>
+<p dir="auto">\[
+\boxed{MSE=\frac{1}{n}\sum_{i=1}^{n}(y_i-\hat y_i)^2}
+\]</p>
+<h3 dir="auto">8. Mean Absolute Error (MAE)</h3>
+<p dir="auto">\[
+\boxed{MAE=\frac{1}{n}\sum_{i=1}^{n}|y_i-\hat y_i|}
+\]</p>
+<h3 dir="auto">9. Root Mean Squared Error (RMSE)</h3>
+<p dir="auto">\[
+\boxed{RMSE=\sqrt{MSE}}
+\]</p>
+<h3 dir="auto">10. R-squared</h3>
+<p dir="auto">\[
+\boxed{R^2=1-\frac{SS_{res}}{SS_{tot}}}
+\]</p>
+<p dir="auto">Where:</p>
+<p dir="auto">\[
+SS_{res}=\sum(y_i-\hat y_i)^2
+\]</p>
+<p dir="auto">\[
+SS_{tot}=\sum(y_i-\bar y)^2
+\]</p>
+<p dir="auto">R² measures how much variation in the target is explained by the model.</p>
+<h3 dir="auto">Python implementation of all metrics</h3>
+<pre dir="ltr"><code dir="ltr" class="language-python">errors = y - yPred
+
+mae = np.mean(np.abs(errors))
+
+mse = np.mean(errors ** 2)
+
+rmse = np.sqrt(mse)
+
+ssRes = np.sum(errors ** 2)
+
+ssTotal = np.sum((y - np.mean(y)) ** 2)
+
+r2 = 1 - (ssRes / ssTotal)
+</code></pre>
+<hr />
+<h2 dir="auto">C. Gradient Descent</h2>
+<h3 dir="auto">1. Prediction</h3>
+<p dir="auto">\[
+\hat y=mx+b
+\]</p>
+<h3 dir="auto">2. Loss function (MSE)</h3>
+<p dir="auto">\[
+\boxed{L(m,b)=\frac{1}{n}\sum(y_i-\hat y_i)^2}
+\]</p>
+<h3 dir="auto">3. Derivative with respect to slope</h3>
+<p dir="auto">\[
+\boxed{
+\frac{\partial L}{\partial m}
+=
+\frac{-2}{n}\sum x_i(y_i-\hat y_i)
+}
+\]</p>
+<h3 dir="auto">4. Derivative with respect to intercept</h3>
+<p dir="auto">\[
+\boxed{
+\frac{\partial L}{\partial b}
+=
+\frac{-2}{n}\sum(y_i-\hat y_i)
+}
+\]</p>
+<h3 dir="auto">5. Update slope</h3>
+<p dir="auto">\[
+\boxed{m_{new}=m_{old}-\alpha\frac{\partial L}{\partial m}}
+\]</p>
+<h3 dir="auto">6. Update intercept</h3>
+<p dir="auto">\[
+\boxed{b_{new}=b_{old}-\alpha\frac{\partial L}{\partial b}}
+\]</p>
+<p dir="auto">Here \(\alpha\) is the learning rate.</p>
+<h3 dir="auto">7. Epochs</h3>
+<p dir="auto">An epoch in batch Gradient Descent is one complete pass through the training dataset.</p>
+<p dir="auto"><strong>Gradient Descent process</strong></p>
+<ol dir="auto">
+<li>Initialize \(m=0,\ b=0\).</li>
+<li>Calculate predictions.</li>
+<li>Calculate loss.</li>
+<li>Calculate gradients.</li>
+<li>Update \(m\) and \(b\).</li>
+<li>Repeat for the specified epochs.</li>
+</ol>
+<hr />
+<h2 dir="auto">D. Decision Trees</h2>
+<h3 dir="auto">1. Probability</h3>
+<p dir="auto">\[
+P(Class)=\frac{\text{Number of samples in class}}{\text{Total samples}}
+\]</p>
+<h3 dir="auto">2. Gini Impurity</h3>
+<p dir="auto">\[
+\boxed{Gini=1-\sum_{i=1}^{k}p_i^2}
+\]</p>
+<p dir="auto">For binary classification:</p>
+<p dir="auto">\[
+Gini=1-p_1^2-p_2^2
+\]</p>
+<h3 dir="auto">3. Weighted Gini</h3>
+<p dir="auto">\[
+\boxed{
+Gini_{split}=\sum_{j=1}^{m}\frac{N_j}{N}Gini_j
+}
+\]</p>
+<p dir="auto">Where:</p>
+<ul dir="auto">
+<li>\(N_j\): samples in child node.</li>
+<li>\(N\): total samples.</li>
+<li>\(m\): number of child nodes.</li>
+</ul>
+<h3 dir="auto">4. Entropy</h3>
+<p dir="auto">\[
+\boxed{H(S)=-\sum_{i=1}^{k}p_i\log_2(p_i)}
+\]</p>
+<p dir="auto">Special case:</p>
+<p dir="auto">\[
+0\log_2(0)=0
+\]</p>
+<h3 dir="auto">5. Weighted Entropy</h3>
+<p dir="auto">\[
+\boxed{
+H_{weighted}=\sum_{j=1}^{m}\frac{N_j}{N}H(S_j)
+}
+\]</p>
+<h3 dir="auto">6. Information Gain</h3>
+<p dir="auto">\[
+\boxed{IG=H(S)-H_{weighted}}
+\]</p>
+<h3 dir="auto">7. Best split</h3>
+<ul dir="auto">
+<li>For Gini: choose the split with the lowest weighted Gini.</li>
+<li>For Information Gain: choose the split with the highest Information Gain.</li>
+</ul>
+<h3 dir="auto">8. Classification accuracy</h3>
+<p dir="auto">\[
+\boxed{
+Accuracy=\frac{TP+TN}{TP+TN+FP+FN}
+}
+\]</p>
+<h3 dir="auto">9. Precision</h3>
+<p dir="auto">\[
+Precision=\frac{TP}{TP+FP}
+\]</p>
+<h3 dir="auto">10. Recall</h3>
+<p dir="auto">\[
+Recall=\frac{TP}{TP+FN}
+\]</p>
+<h3 dir="auto">11. F1 Score</h3>
+<p dir="auto">\[
+F1=2\times\frac{Precision\times Recall}{Precision+Recall}
+\]</p>
+<h3 dir="auto">Confusion matrix</h3>
+<table dir="auto">
+<thead>
+<tr>
+<th></th>
+<th>Predicted Positive</th>
+<th>Predicted Negative</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Actual Positive</td>
+<td>TP</td>
+<td>FN</td>
+</tr>
+<tr>
+<td>Actual Negative</td>
+<td>FP</td>
+<td>TN</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 dir="auto">E. K-Means Clustering</h2>
+<h3 dir="auto">1. Euclidean Distance</h3>
+<p dir="auto">For two-dimensional points:</p>
+<p dir="auto">\[
+\boxed{
+d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}
+}
+\]</p>
+<p dir="auto">For n-dimensional points:</p>
+<p dir="auto">\[
+d(x,c)=\sqrt{\sum_{j=1}^{n}(x_j-c_j)^2}
+\]</p>
+<h3 dir="auto">2. Squared Euclidean Distance</h3>
+<p dir="auto">\[
+d^2(x,c)=\sum_{j=1}^{n}(x_j-c_j)^2
+\]</p>
+<p dir="auto">You can use this to find the nearest centroid without calculating the square root.</p>
+<h3 dir="auto">3. Cluster Assignment</h3>
+<p dir="auto">\[
+\boxed{C_i=\arg\min_j d(x_i,\mu_j)}
+\]</p>
+<p dir="auto">Assign each point to its nearest centroid.</p>
+<h3 dir="auto">4. Centroid Update</h3>
+<p dir="auto">\[
+\boxed{
+\mu_j=\frac{1}{N_j}\sum_{i=1}^{N_j}x_i
+}
+\]</p>
+<p dir="auto">Calculate the mean of all points belonging to that cluster.</p>
+<h3 dir="auto">5. Within-Cluster Sum of Squares (WCSS)</h3>
+<p dir="auto">\[
+\boxed{
+WCSS=\sum_{j=1}^{k}\sum_{x_i\in C_j}
+\|x_i-\mu_j\|^2
+}
+\]</p>
+<p dir="auto">This measures the total squared distance of points from their respective centroids.</p>
+<h3 dir="auto">6. Centroid Shift</h3>
+<p dir="auto">\[
+Shift=\sqrt{\sum_{j=1}^{d}(\mu_{new,j}-\mu_{old,j})^2}
+\]</p>
+<p dir="auto">If centroid shifts become zero (or sufficiently small under a tolerance), the algorithm has converged.</p>
+<hr />
+<h1 dir="auto">3. Quick revision table</h1>
+<h2 dir="auto">Most important formulas to memorize</h2>
+<p dir="auto"><strong>My recommendation for exam preparation:</strong> Memorize the formulas, but especially understand how to translate each one into Python. Your examiner can change the dataset, class labels, number of features, initial centroids or learning rate without changing the underlying algorithm.</p>
             
         </div>
     </div>
