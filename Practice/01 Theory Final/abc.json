@@ -1,0 +1,62 @@
+{
+  "network": "SehatLink-Sindh",
+  "regions": [
+    {
+      "regionName": "LowerSindh",
+      "batches": [
+        {
+          "batchCode": "SL-901",
+          "itemName": "Insulin-R",
+          "unitsLeft": 40,
+          "daysToExpiry": 14,
+          "inStock": true
+        },
+        {
+          "batchCode": "SL-902",
+          "itemName": "ORS-Pack",
+          "unitsLeft": 0,
+          "daysToExpiry": 5,
+          "inStock": false
+        }
+      ]
+    },
+    {
+      "regionName": "UpperSindh",
+      "batches": [
+        {
+          "batchCode": "SL-903",
+          "itemName": "Typhoid-Vax",
+          "unitsLeft": 25,
+          "daysToExpiry": 9,
+          "inStock": true
+        },
+        {
+          "batchCode": "SL-904",
+          "itemName": "Amoxicillin",
+          "unitsLeft": 60,
+          "daysToExpiry": 30,
+          "inStock": true
+        }
+      ]
+    },
+    {
+      "regionName": "TharZone",
+      "batches": [
+        {
+          "batchCode": "SL-905",
+          "itemName": "AntiVenom",
+          "unitsLeft": 15,
+          "daysToExpiry": 7,
+          "inStock": true
+        },
+        {
+          "batchCode": "SL-906",
+          "itemName": "Saline-IV",
+          "unitsLeft": 0,
+          "daysToExpiry": 3,
+          "inStock": false
+        }
+      ]
+    }
+  ]
+}

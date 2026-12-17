@@ -1,0 +1,3525 @@
+<!DOCTYPE html>
+<html lang="en-US" data-theme="dark">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="https://chat.openai.com/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exam Prep Plan
+</title>
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/styles/github-dark.min.css"
+        integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH"
+        crossorigin="anonymous"
+    >
+    <script
+        defer
+        src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/highlight.min.js"
+        integrity="sha384-wjfDDhOPPdjtva8vWBhWeVprSpmxisEu5aYT3q1JyACqXpdKpo3PWZTMVq24MBix"
+        crossorigin="anonymous"
+    ></script>
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.19.1/katex.min.css"
+        integrity="sha384-WwGtaC6ywCHxA5cstpj/3+xIZvTez8dq2IcBQaXRkenHZ7FVVq1ZROtURwfbtTlG"
+        crossorigin="anonymous"
+    >
+    <script
+        defer
+        src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.19.1/katex.min.js"
+        integrity="sha384-a1WQdjRj162i159OYq041X6I4K8NenkrI09LlPmiHg0YOb7CR+wJOraXwK9abpnE"
+        crossorigin="anonymous"
+    ></script>
+    <script
+        defer
+        src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.19.1/contrib/auto-render.min.js"
+        integrity="sha384-bjyGPfbij8/NDKJhSGZNP/khQVgtHUE5exjm4Ydllo42FwIgYsdLO2lXGmRBf5Mz"
+        crossorigin="anonymous"
+    ></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            if (window.hljs) window.hljs.highlightAll()
+            if (window.renderMathInElement) {
+                renderMathInElement(document.body, {
+                    delimiters: [
+                        { left: "\\[", right: "\\]", display: true },
+                        { left: "\\(", right: "\\)", display: false }
+                    ],
+                    throwOnError: false,
+                    ignoredClasses: ["no-katex"]
+                })
+            }
+        })
+    </script>
+
+    <style>
+        :root {
+            --page-text: #0d0d0d;
+            --page-bg: #fff;
+            --td-borders: #374151;
+            --th-borders: #4b5563;
+            --tw-prose-code: var(--page-text);
+            --tw-prose-counters: #9b9b9b;
+            --tw-prose-headings: var(--page-text);
+            --tw-prose-hr: rgba(0,0,0,.25);
+            --tw-prose-links: var(--page-text);
+            --tw-prose-quotes: var(--page-text);
+            --meta-title: #616c77;
+            --toggle-border: #e2e8f0;
+        }
+
+        [data-theme="dark"] {
+            --page-text: #ececec;
+            --page-bg: #212121;
+            --tw-prose-code: var(--page-text);
+            --tw-prose-counters: #9b9b9b;
+            --tw-prose-headings: var(--page-text);
+            --tw-prose-hr: hsla(0,0%,100%,.25);
+            --tw-prose-links: var(--page-text);
+            --tw-prose-quotes: var(--page-text);
+            --meta-title: #959faa;
+            --toggle-border: #424242;
+        }
+
+        * {
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        ::-webkit-scrollbar {
+            height: 1rem;
+            width: .5rem
+        }
+
+        ::-webkit-scrollbar:horizontal {
+            height: .5rem;
+            width: 1rem
+        }
+
+        ::-webkit-scrollbar-track {
+            background-color: transparent;
+            border-radius: 9999px
+        }
+
+        ::-webkit-scrollbar-thumb {
+            --tw-border-opacity: 1;
+            background-color: rgba(217,217,227,.8);
+            border-color: rgba(255,255,255,var(--tw-border-opacity));
+            border-radius: 9999px;
+            border-width: 1px
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            --tw-bg-opacity: 1;
+            background-color: rgba(236,236,241,var(--tw-bg-opacity))
+        }
+
+        [data-theme="dark"] ::-webkit-scrollbar-thumb {
+            --tw-bg-opacity: 1;
+            background-color: rgba(86,88,105,var(--tw-bg-opacity))
+        }
+
+        [data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+            --tw-bg-opacity: 1;
+            background-color: rgba(172,172,190,var(--tw-bg-opacity))
+        }
+
+        @media (min-width: 768px) {
+            .scrollbar-trigger ::-webkit-scrollbar-thumb {
+                visibility:hidden
+            }
+
+            .scrollbar-trigger:hover ::-webkit-scrollbar-thumb {
+                visibility: visible
+            }
+        }
+
+        body {
+            font-family: Söhne,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif,Helvetica Neue,Arial,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;
+            font-size: 14px;
+            line-height: 1.5;
+            color: var(--page-text);
+            background-color: var(--page-bg);
+            margin: 0;
+            padding: 0;
+        }
+
+        [data-theme="light"] .sun {
+            display: none;
+        }
+
+        [data-theme="dark"] .moon {
+            display: none;
+        }
+
+        .toggle {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 32px;
+            height: 32px;
+            border-radius: 4px;
+            color: var(--page-text);
+            background-color: var(--page-bg);
+            border: 1px solid var(--toggle-border);
+            cursor: pointer;
+        }
+
+        [data-width="narrow"] .width-toggle .expand {
+            display: block;
+        }
+
+        [data-width="wide"] .width-toggle .narrow {
+            display: block;
+        }
+
+        .width-toggle {
+            margin-left: 8px;
+        }
+
+        .width-toggle svg {
+            display: none;
+        }
+
+        .metadata_container {
+            display: flex;
+            flex-direction: column;
+            margin-top: 8px;
+            padding-left: 1rem;
+        }
+
+        .metadata_item {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            border-radius: 16px;
+            padding: 4px 0.5rem;
+        }
+
+        .metadata_item:hover {
+            background-color: rgba(0,0,0,.1);
+        }
+
+        .metadata_item > div:first-child {
+            flex: 0 1 100px;
+            color: var(--meta-title);
+        }
+
+        .metadata_item > div:last-child {
+            flex: 1;
+        }
+
+        a {
+            color: var(--tw-prose-links);
+            font-size: 0.8rem;
+            text-decoration-line: underline;
+            text-underline-offset: 2px;
+        }
+
+        .conversation-content > p:first-child,
+        ol:first-child {
+            margin-top: 0;
+        }
+
+        :not(pre)>code {
+            color: var(--tw-prose-code);
+            font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+            font-size: .92em;
+            background-color: rgba(0, 0, 0, .09);
+            border-radius: 6px;
+            padding: 1px 6px;
+        }
+
+        [data-theme="dark"] :not(pre)>code {
+            background-color: rgba(255, 255, 255, .1);
+        }
+
+        hr {
+            width: 100%;
+            height: 0;
+            border: 1px solid var(--tw-prose-hr);
+            margin-bottom: 1em;
+            margin-top: 1em;
+        }
+
+        pre {
+            color: #ffffff;
+            background-color: #000000;
+            overflow-x: auto;
+            margin: 0 0 1rem 0;
+            padding: 1rem;
+            border-radius: 0.375rem;
+        }
+
+        /* The highlight.js theme pads and colors `code.hljs`, but only for languages it knows */
+        pre>code.hljs {
+            padding: 0;
+            background: none;
+        }
+
+        pre>code {
+            font-family: Söhne Mono, Monaco, Andale Mono, Ubuntu Mono, monospace !important;
+            font-weight: 400;
+            font-size: .875em;
+            line-height: 1.7142857;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            color: var(--tw-prose-headings);
+            margin: 0;
+        }
+
+        h1 {
+            font-size: 2.25em;
+            font-weight: 600;
+            line-height: 1.1111111;
+            margin-bottom: 0.8888889em;
+            margin-top: 0;
+        }
+
+        h2 {
+            font-size: 1.5em;
+            font-weight: 700;
+            line-height: 1.3333333;
+            margin-bottom: 1em;
+            margin-top: 2em;
+        }
+
+        h3 {
+            font-size: 1.25em;
+            font-weight: 600;
+            line-height: 1.6;
+            margin-bottom: .6em;
+            margin-top: 1.6em;
+        }
+
+        h4 {
+            font-weight: 400;
+            line-height: 1.5;
+            margin-bottom: .5em;
+            margin-top: 1.5em
+        }
+
+        h3,h4 {
+            margin-bottom: .5rem;
+            margin-top: 1rem;
+        }
+
+        h5 {
+            font-weight: 600;
+        }
+
+        blockquote {
+            border-inline-start: 2px solid rgba(142,142,160,1);
+            color: var(--tw-prose-quotes);
+            font-style: italic;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 1rem;
+            margin: 1.6em 0;
+            padding-inline-start: 1em;
+            quotes: "\201C""\201D""\2018""\2019";
+        }
+
+        blockquote p:first-of-type:before {
+            content: open-quote;
+        }
+
+        blockquote p:last-of-type:after {
+            content: close-quote;
+        }
+
+        ol, ul {
+            padding-inline-start: 1.1rem;
+        }
+
+        ::marker {
+            color: var(--tw-prose-counters);
+            font-weight: 400;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 0;
+            table-layout: auto;
+            text-align: start;
+            font-size: .875em;
+            line-height: 1.7142857;
+        }
+
+        table * {
+            box-sizing: border-box;
+            border-width: 0;
+            border-style: solid;
+            border-color: #d9d9e3;
+        }
+
+        table thead {
+            border-bottom-color: var(--th-borders);
+            border-bottom-width: 1px;
+        }
+
+        table th {
+            background-color: rgba(236,236,241,.2);
+            border-bottom-width: 1px;
+            border-inline-start-width: 1px;
+            border-top-width: 1px;
+            padding: 0.25rem 0.75rem;
+        }
+
+        table th:first-child {
+            border-start-start-radius: 0.375rem;
+        }
+
+        table th:last-child {
+            border-inline-end-width: 1px;
+            border-start-end-radius: 0.375rem;
+        }
+
+        table tbody tr {
+            border-bottom-color: var(--td-borders);
+            border-bottom-width: 1px;
+        }
+
+        table tbody tr:last-child {
+            border-bottom-width: 0;
+        }
+
+        table tbody tr:last-child td:first-child {
+            border-end-start-radius: 0.375rem;
+        }
+
+        table tbody tr:last-child td:last-child {
+            border-end-end-radius: 0.375rem;
+        }
+
+        table td {
+            border-bottom-width: 1px;
+            border-inline-start-width: 1px;
+            padding: 0.25rem 0.75rem;
+        }
+
+        table td:last-child {
+            border-inline-end-width: 1px;
+        }
+
+        [type=checkbox], [type=radio] {
+            accent-color: #2563eb;
+        }
+
+        .conversation {
+            margin: 0 auto;
+            padding: 1rem;
+            max-width: 64rem;
+        }
+
+        /* Narrow is the default width, so only wide overrides it */
+        [data-width="wide"] .conversation {
+            /* Never narrower than the default width on small screens */
+            max-width: max(90%, 48rem);
+        }
+
+        @media (min-width: 768px) {
+            .conversation {
+                max-width: 48rem;
+            }
+        }
+
+        .conversation-header {
+            margin-bottom: 1rem;
+        }
+
+        .conversation-header h1 {
+            margin: 0;
+        }
+
+        .conversation-header h1 a {
+            font-size: 1.5rem;
+        }
+
+        .conversation-header .conversation-export {
+            margin-top: 0.5rem;
+            font-size: 0.8rem;
+        }
+
+        .conversation-header p {
+            margin-top: 0.5rem;
+            font-size: 0.8rem;
+        }
+
+        .conversation-item {
+            display: flex;
+            position: relative;
+            padding: 1rem;
+            border-left: 1px solid rgba(0,0,0,.1);
+            border-right: 1px solid rgba(0,0,0,.1);
+            border-bottom: 1px solid rgba(0,0,0,.1);
+        }
+
+        .conversation-item:first-of-type {
+            border-top: 1px solid rgba(0,0,0,.1);
+        }
+
+        .author {
+            display: flex;
+            flex: 0 0 30px;
+            justify-content: center;
+            align-items: center;
+            width: 30px;
+            height: 30px;
+            border-radius: 0.125rem;
+            margin-right: 1rem;
+            overflow: hidden;
+        }
+
+        .author svg {
+            color: #fff;
+            width: 22px;
+            height: 22px;
+        }
+
+        .author img {
+            content: url("data:image/svg+xml,%3Csvg%20stroke%3D%22currentColor%22%20fill%3D%22none%22%20stroke-width%3D%221.5%22%20viewBox%3D%22-6%20-6%2036%2036%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20style%3D%22color%3A%20white%3B%20background%3A%20%23ab68ff%3B%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M20%2021v-2a4%204%200%200%200-4-4H8a4%204%200%200%200-4%204v2%22%3E%3C%2Fpath%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%227%22%20r%3D%224%22%3E%3C%2Fcircle%3E%3C%2Fsvg%3E");
+            width: 100%;
+            height: 100%;
+        }
+
+        .author.assistant {
+            background-color: rgb(16, 163, 127);
+        }
+
+        .conversation-content-wrapper {
+            display: flex;
+            position: relative;
+            overflow: hidden;
+            flex: 1 1 auto;
+            flex-direction: column;
+        }
+
+        .thinking {
+            font-size: 0.875rem;
+            line-height: 1.5;
+            margin-bottom: 0.75rem;
+            border: 1px solid #d1d5db;
+            border-radius: 0.5rem;
+            padding: 0.5rem 0.75rem;
+        }
+
+        .thinking summary {
+            cursor: pointer;
+            font-weight: 500;
+            color: #6b7280;
+        }
+
+        .thinking p {
+            margin: 0.5rem 0;
+            color: #6b7280;
+        }
+
+        [data-theme="dark"] .thinking {
+            border-color: #4b5563;
+        }
+
+        [data-theme="dark"] .thinking summary,
+        [data-theme="dark"] .thinking p {
+            color: #9ca3af;
+        }
+
+        .conversation-content {
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .conversation-content p {
+            white-space: pre-wrap;
+            line-height: 28px;
+        }
+
+        .conversation-content img, .conversation-content video {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 2em;
+            margin-top: 2em;
+        }
+
+        .attachments {
+            list-style: none;
+            margin: 0.5rem 0 0;
+            padding: 0;
+            font-size: 0.875rem;
+            color: #6b7280;
+        }
+
+        [data-theme="dark"] .attachments {
+            color: #9ca3af;
+        }
+
+        .time {
+            position: absolute;
+            right: 8px;
+            bottom: 0;
+            font-size: 0.8rem;
+            color: #acacbe
+        }
+
+    </style>
+</head>
+
+<body>
+    <svg aria-hidden="true" style="position: absolute; width: 0; height: 0; overflow: hidden;" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <symbol id="chatgpt" viewBox="0 0 41 41">
+            <path d="M37.5324 16.8707C37.9808 15.5241 38.1363 14.0974 37.9886 12.6859C37.8409 11.2744 37.3934 9.91076 36.676 8.68622C35.6126 6.83404 33.9882 5.3676 32.0373 4.4985C30.0864 3.62941 27.9098 3.40259 25.8215 3.85078C24.8796 2.7893 23.7219 1.94125 22.4257 1.36341C21.1295 0.785575 19.7249 0.491269 18.3058 0.500197C16.1708 0.495044 14.0893 1.16803 12.3614 2.42214C10.6335 3.67624 9.34853 5.44666 8.6917 7.47815C7.30085 7.76286 5.98686 8.3414 4.8377 9.17505C3.68854 10.0087 2.73073 11.0782 2.02839 12.312C0.956464 14.1591 0.498905 16.2988 0.721698 18.4228C0.944492 20.5467 1.83612 22.5449 3.268 24.1293C2.81966 25.4759 2.66413 26.9026 2.81182 28.3141C2.95951 29.7256 3.40701 31.0892 4.12437 32.3138C5.18791 34.1659 6.8123 35.6322 8.76321 36.5013C10.7141 37.3704 12.8907 37.5973 14.9789 37.1492C15.9208 38.2107 17.0786 39.0587 18.3747 39.6366C19.6709 40.2144 21.0755 40.5087 22.4946 40.4998C24.6307 40.5054 26.7133 39.8321 28.4418 38.5772C30.1704 37.3223 31.4556 35.5506 32.1119 33.5179C33.5027 33.2332 34.8167 32.6547 35.9659 31.821C37.115 30.9874 38.0728 29.9178 38.7752 28.684C39.8458 26.8371 40.3023 24.6979 40.0789 22.5748C39.8556 20.4517 38.9639 18.4544 37.5324 16.8707ZM22.4978 37.8849C20.7443 37.8874 19.0459 37.2733 17.6994 36.1501C17.7601 36.117 17.8666 36.0586 17.936 36.0161L25.9004 31.4156C26.1003 31.3019 26.2663 31.137 26.3813 30.9378C26.4964 30.7386 26.5563 30.5124 26.5549 30.2825V19.0542L29.9213 20.998C29.9389 21.0068 29.9541 21.0198 29.9656 21.0359C29.977 21.052 29.9842 21.0707 29.9867 21.0902V30.3889C29.9842 32.375 29.1946 34.2791 27.7909 35.6841C26.3872 37.0892 24.4838 37.8806 22.4978 37.8849ZM6.39227 31.0064C5.51397 29.4888 5.19742 27.7107 5.49804 25.9832C5.55718 26.0187 5.66048 26.0818 5.73461 26.1244L13.699 30.7248C13.8975 30.8408 14.1233 30.902 14.3532 30.902C14.583 30.902 14.8088 30.8408 15.0073 30.7248L24.731 25.1103V28.9979C24.7321 29.0177 24.7283 29.0376 24.7199 29.0556C24.7115 29.0736 24.6988 29.0893 24.6829 29.1012L16.6317 33.7497C14.9096 34.7416 12.8643 35.0097 10.9447 34.4954C9.02506 33.9811 7.38785 32.7263 6.39227 31.0064ZM4.29707 13.6194C5.17156 12.0998 6.55279 10.9364 8.19885 10.3327C8.19885 10.4013 8.19491 10.5228 8.19491 10.6071V19.808C8.19351 20.0378 8.25334 20.2638 8.36823 20.4629C8.48312 20.6619 8.64893 20.8267 8.84863 20.9404L18.5723 26.5542L15.206 28.4979C15.1894 28.5089 15.1703 28.5155 15.1505 28.5173C15.1307 28.5191 15.1107 28.516 15.0924 28.5082L7.04046 23.8557C5.32135 22.8601 4.06716 21.2235 3.55289 19.3046C3.03862 17.3858 3.30624 15.3413 4.29707 13.6194ZM31.955 20.0556L22.2312 14.4411L25.5976 12.4981C25.6142 12.4872 25.6333 12.4805 25.6531 12.4787C25.6729 12.4769 25.6928 12.4801 25.7111 12.4879L33.7631 17.1364C34.9967 17.849 36.0017 18.8982 36.6606 20.1613C37.3194 21.4244 37.6047 22.849 37.4832 24.2684C37.3617 25.6878 36.8382 27.0432 35.9743 28.1759C35.1103 29.3086 33.9415 30.1717 32.6047 30.6641C32.6047 30.5947 32.6047 30.4733 32.6047 30.3889V21.188C32.6066 20.9586 32.5474 20.7328 32.4332 20.5338C32.319 20.3348 32.154 20.1698 31.955 20.0556ZM35.3055 15.0128C35.2464 14.9765 35.1431 14.9142 35.069 14.8717L27.1045 10.2712C26.906 10.1554 26.6803 10.0943 26.4504 10.0943C26.2206 10.0943 25.9948 10.1554 25.7963 10.2712L16.0726 15.8858V11.9982C16.0715 11.9783 16.0753 11.9585 16.0837 11.9405C16.0921 11.9225 16.1048 11.9068 16.1207 11.8949L24.1719 7.25025C25.4053 6.53903 26.8158 6.19376 28.2383 6.25482C29.6608 6.31589 31.0364 6.78077 32.2044 7.59508C33.3723 8.40939 34.2842 9.53945 34.8334 10.8531C35.3826 12.1667 35.5464 13.6095 35.3055 15.0128ZM14.2424 21.9419L10.8752 19.9981C10.8576 19.9893 10.8423 19.9763 10.8309 19.9602C10.8195 19.9441 10.8122 19.9254 10.8098 19.9058V10.6071C10.8107 9.18295 11.2173 7.78848 11.9819 6.58696C12.7466 5.38544 13.8377 4.42659 15.1275 3.82264C16.4173 3.21869 17.8524 2.99464 19.2649 3.1767C20.6775 3.35876 22.0089 3.93941 23.1034 4.85067C23.0427 4.88379 22.937 4.94215 22.8668 4.98473L14.9024 9.58517C14.7025 9.69878 14.5366 9.86356 14.4215 10.0626C14.3065 10.2616 14.2466 10.4877 14.2479 10.7175L14.2424 21.9419ZM16.071 17.9991L20.4018 15.4978L24.7325 17.9975V22.9985L20.4018 25.4983L16.071 22.9985V17.9991Z" fill="currentColor"></path>
+        </symbol>
+    </svg>
+    <div class="conversation">
+        <div class="conversation-header">
+            <h1>
+                <a href="https://chatgpt.com/c/6b225bae-4b14-83ee-83f2-40bc18dbc178" target="_blank" rel="noopener noreferrer">Exam Prep Plan
+</a>
+                <button class="toggle">
+                    <svg class="sun" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg class="moon" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <button class="toggle width-toggle">
+                    <svg class="expand" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg" style="display: block;">
+                        <path d="M3 12h18M6 8l-4 4 4 4M18 8l4 4-4 4"></path>
+                    </svg>
+                    <svg class="narrow" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg" style="display: none;">
+                        <path d="M3 12h7M14 12h7M6 16l4-4-4-4M18 16l-4-4 4-4"></path>
+                    </svg>
+                </button>
+            </h1>
+            <div class="conversation-export">
+                <p>Exported by
+                <a href="https://github.com/pionxzh/chatgpt-exporter.git">ChatGPT Exporter</a>
+                at 2026-12-16T09:55:56.424Z</p>
+            </div>
+            
+        </div>
+
+        
+<div class="conversation-item">
+    <div class="author user">
+        <img alt="You" />
+    </div>
+    <div class="conversation-content-wrapper">
+        
+        <div class="conversation-content">
+            <img src="data:image/webp;base64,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" height="654" width="410" decoding="async" />
+<img src="data:image/webp;base64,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" height="321" width="423" decoding="async" />
+<p class="no-katex" dir="auto">this is the final exam paper of last year, check the difficulty level, the difficulty will be same as that one or may increase so make me prep for the exan, i alr know everything so far but i think not practices to enoigh to solve that level of difficulty we will start from 1st topic (Pthton data Types) till end ML, we will break it into three parts 
+1st part:
+all basics like dict, list, tuple,func, file handeling etc, with difficulty same as paper(dont give easy ones), Part 2 OOP hasA and IsA ,  part 3: then Pandas, matplotlib , ML ( K-means, linear Regression and Decision tree)
+
+I have also attached my Assignemnt which is the most important according to my teacher it make us pass the paper with good marks, 
+
+Now what u have to do is give me code of difficult questions like frompast paper and Assingment (Example Q2 of past paper) part wise, All i want it i wnt a code that contain all basic-advance that may ask in paper so that i can solve any thing by own,</p>
+            <ul class="attachments"><li>📎 Final Exam BAI-3A PAI Fall 2025.pdf</li><li>📎 Assignment PAI - Fall 2026.pdf</li></ul>
+        </div>
+    </div>
+    
+</div>
+
+
+<div class="conversation-item">
+    <div class="author assistant">
+        <svg width="41" height="41"><use xlink:href="#chatgpt" /></svg>
+    </div>
+    <div class="conversation-content-wrapper">
+        
+        <div class="conversation-content">
+            <p dir="auto">I've gone through both PDFs, including all 10 pages of the Fall 2025 final exam and all 13 pages of your Fall 2026 assignments.</p>
+<p dir="auto">My recommendation is that we prepare at a level <strong>slightly harder than last year's final exam</strong>. If you can solve the problems in your assignments independently, you should be in a strong position for the final.</p>
+<h1 dir="auto">1. Difficulty analysis</h1>
+<p dir="auto"><strong>Fall 2025 final exam</strong></p>
+<h1 dir="auto">8/10</h1>
+<p dir="auto">(Application-heavy)</p>
+<p dir="auto">The paper tests whether you can combine multiple Python concepts rather than simply remember syntax.</p>
+<ul dir="auto">
+<li>
+<p>Q1: Find syntax errors in four code snippets.</p>
+</li>
+<li>
+<p>Q2: Four functions connecting nested inventory and sales datasets, including list comprehension and category analysis.</p>
+</li>
+<li>
+<p>Q3: OOP inheritance, composition, encapsulation and object relationships.</p>
+</li>
+<li>
+<p>Q4: Pandas cleaning, feature engineering, grouping and four Matplotlib plots.</p>
+</li>
+<li>
+<p>Q5: Implement linear regression using OLS.</p>
+</li>
+<li>
+<p>Q6: Calculate Gini impurity and select a decision-tree root.</p>
+<p>Source: Fall 2025 final exam, pages 1-10.</p>
+<hr />
+<p><strong>Fall 2026 assignments</strong></p>
+<h1>9/10</h1>
+<p>(More demanding)</p>
+<p>Your assignments go further:</p>
+</li>
+<li>
+<p>Assignment 01: API handling, JSON serialization, nested traversal, sets, OOP relationships, Pandas and OLS.</p>
+</li>
+<li>
+<p>Assignment 02: Pandas aggregation, binning, gradient descent and K-Means convergence.</p>
+</li>
+<li>
+<p>Assignment 03: Decision trees from scratch, entropy, information gain, confusion matrix, regression and K-Means from scratch.</p>
+<p>Source: Fall 2026 assignment, pages 1-13.</p>
+</li>
+</ul>
+<p dir="auto"><strong>Important observation:</strong> Your teacher is testing combinations of concepts. For example, Q2 of the previous final isn't simply a dictionary question. It combines dictionaries, lists, tuples, nested loops, functions, list comprehension, searching and aggregation.</p>
+<p dir="auto">That's exactly how I'll prepare you.</p>
+<h1 dir="auto">2. Our three-part preparation plan</h1>
+<p dir="auto"><strong>Part 1 - Python fundamentals</strong> (Starting here)</p>
+<ul dir="auto">
+<li>Variables, data types and type conversion</li>
+<li>Lists, tuples, dictionaries and sets</li>
+<li>Nested data structures</li>
+<li>Loops, conditions and nested traversal</li>
+<li>Functions, arguments, return values and scope</li>
+<li>List/dictionary comprehensions</li>
+<li>Lambda, <code dir="ltr">zip()</code>, <code dir="ltr">enumerate()</code></li>
+<li>String manipulation</li>
+<li>File handling: TXT, CSV and JSON</li>
+<li>APIs, requests and exception handling</li>
+<li>Debugging incorrect code</li>
+</ul>
+<hr />
+<p dir="auto"><strong>Part 2 - OOP</strong></p>
+<ul dir="auto">
+<li>Classes and objects</li>
+<li>Constructors and instance attributes</li>
+<li>Encapsulation and private attributes</li>
+<li>Inheritance (Is-A)</li>
+<li>Composition (Has-A)</li>
+<li>Multiple inheritance</li>
+<li>Method overriding</li>
+<li><code dir="ltr">super()</code></li>
+<li>Polymorphism</li>
+<li>Real-world combined OOP problems like past-paper Q3 and Assignment 01.</li>
+</ul>
+<hr />
+<p dir="auto"><strong>Part 3 - Data analysis and ML</strong></p>
+<ul dir="auto">
+<li>NumPy arrays and vectorization</li>
+<li>Pandas Series and DataFrames</li>
+<li>Data cleaning, missing values and outliers</li>
+<li>Filtering, <code dir="ltr">.loc</code>, <code dir="ltr">.iloc</code>, <code dir="ltr">groupby</code>, <code dir="ltr">agg</code>, <code dir="ltr">cut</code></li>
+<li>Merging and aggregation</li>
+<li>Matplotlib: all major plots and subplot layouts</li>
+<li>Linear Regression: OLS and Gradient Descent from scratch</li>
+<li>Decision Trees: Entropy, Information Gain and Gini</li>
+<li>Confusion Matrix and Accuracy</li>
+<li>K-Means: distances, assignments, centroid updates and convergence</li>
+</ul>
+<h2 dir="auto">How we'll practice</h2>
+<p dir="auto">For every topic, I'll give you:</p>
+<ol dir="auto">
+<li>Difficult exam-style questions, not basic exercises.</li>
+<li>Complete Python code containing the relevant concepts.</li>
+<li>Questions combining multiple topics, like your teacher's paper.</li>
+<li>Common errors and debugging challenges.</li>
+<li>Dry-run requirements where appropriate.</li>
+</ol>
+<p dir="auto">I'll also use camelCase naming, as explicitly required by your assignment.</p>
+<p dir="auto">One important rule: we'll implement ML algorithms using NumPy and Python, not Scikit-learn, because your assignment explicitly requires implementations from scratch.</p>
+<hr />
+<h1 dir="auto">3. Part 1 - Python fundamentals</h1>
+<p dir="auto">We'll start with the most important foundation: <strong>Python data types and nested data structures</strong>.</p>
+<h2 dir="auto">Question 1 - Advanced Inventory &amp; Sales Management System</h2>
+<p dir="auto">(Exam difficulty: 9/10) (Past-paper inspired)</p>
+<p dir="auto">This question is deliberately designed around the structure of Fall 2025 Q2 (page 4-5), with additional concepts from your assignments.</p>
+<h3 dir="auto">Problem statement</h3>
+<p dir="auto">You are developing an inventory management system for an electronics store.</p>
+<p dir="auto">You are provided with two datasets:</p>
+<p dir="auto"><strong>Dataset 1 - Inventory:</strong> A list of dictionaries containing product information.</p>
+<p dir="auto"><strong>Dataset 2 - Sales:</strong> A dictionary containing days as keys and lists of tuples as values. Each tuple contains <code dir="ltr">(productID, quantitySold)</code>.</p>
+<p dir="auto">Your task is to:</p>
+<ol dir="auto">
+<li>Create a lookup dictionary using product IDs as keys.</li>
+<li>Calculate daily revenue using list comprehension.</li>
+<li>Calculate daily profit using <code dir="ltr">(price - cost) × quantity</code>.</li>
+<li>Determine which product category sold the highest total quantity.</li>
+<li>Identify products that were never sold using sets.</li>
+<li>Generate a complete financial report using separate functions.</li>
+<li>Save the report into a JSON file and read it back.</li>
+</ol>
+<h3 dir="auto">Complete solution</h3>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+# Inventory Dataset
+inventoryData = [
+    {&quot;id&quot;: 101, &quot;name&quot;: &quot;Laptop&quot;, &quot;category&quot;: &quot;Computers&quot;, &quot;cost&quot;: 800, &quot;price&quot;: 1200},
+    {&quot;id&quot;: 102, &quot;name&quot;: &quot;Mouse&quot;, &quot;category&quot;: &quot;Accessories&quot;, &quot;cost&quot;: 10, &quot;price&quot;: 25},
+    {&quot;id&quot;: 103, &quot;name&quot;: &quot;Monitor&quot;, &quot;category&quot;: &quot;Computers&quot;, &quot;cost&quot;: 150, &quot;price&quot;: 300},
+    {&quot;id&quot;: 104, &quot;name&quot;: &quot;Keyboard&quot;, &quot;category&quot;: &quot;Accessories&quot;, &quot;cost&quot;: 20, &quot;price&quot;: 50},
+    {&quot;id&quot;: 105, &quot;name&quot;: &quot;Phone&quot;, &quot;category&quot;: &quot;Mobile&quot;, &quot;cost&quot;: 400, &quot;price&quot;: 800},
+    {&quot;id&quot;: 106, &quot;name&quot;: &quot;Tablet&quot;, &quot;category&quot;: &quot;Mobile&quot;, &quot;cost&quot;: 200, &quot;price&quot;: 350}
+]
+
+# Sales Dataset: Lists of Tuples
+salesLog = {
+    &quot;Monday&quot;: [(101, 2), (102, 5), (103, 3)],
+    &quot;Tuesday&quot;: [(103, 1), (105, 2), (102, 3)],
+    &quot;Wednesday&quot;: [(101, 1), (105, 1)],
+    &quot;Thursday&quot;: [(104, 10), (103, 2)],
+    &quot;Friday&quot;: [(101, 3), (102, 2), (105, 5)]
+}
+
+# FUNCTION 1: Create Lookup Dictionary
+def createPriceLookup(inventory):
+    lookupTable = {}
+
+    for product in inventory:
+        productID = product[&quot;id&quot;]
+
+        lookupTable[productID] = {
+            &quot;name&quot;: product[&quot;name&quot;],
+            &quot;category&quot;: product[&quot;category&quot;],
+            &quot;price&quot;: product[&quot;price&quot;],
+            &quot;cost&quot;: product[&quot;cost&quot;]
+        }
+
+    return lookupTable
+
+# FUNCTION 2: Calculate Daily Revenue
+def calculateDailyRevenue(sales, lookupTable):
+
+    dailyRevenue = {}
+
+    for day, transactions in sales.items():
+
+        # List comprehension
+        revenueList = [
+            lookupTable[productID][&quot;price&quot;] * quantity
+            for productID, quantity in transactions
+        ]
+
+        dailyRevenue[day] = sum(revenueList)
+
+    return dailyRevenue
+
+# FUNCTION 3: Calculate Category Performance
+def findTopCategory(inventory, sales):
+
+    categoryQuantity = {}
+
+    # Initialize every category
+    for product in inventory:
+        category = product[&quot;category&quot;]
+        categoryQuantity[category] = 0
+
+    for day, transactions in sales.items():
+
+        for productID, quantity in transactions:
+
+            for product in inventory:
+
+                if product[&quot;id&quot;] == productID:
+
+                    category = product[&quot;category&quot;]
+                    categoryQuantity[category] += quantity
+
+    topCategory = max(categoryQuantity, key=categoryQuantity.get)
+
+    return topCategory
+
+# FUNCTION 4: Generate Complete Report
+def generateReport(inventory, sales):
+
+    lookupTable = createPriceLookup(inventory)
+
+    dailyRevenue = calculateDailyRevenue(sales, lookupTable)
+
+    dailyProfit = {}
+
+    for day, transactions in sales.items():
+
+        profitList = [
+            (lookupTable[productID][&quot;price&quot;] -
+             lookupTable[productID][&quot;cost&quot;]) * quantity
+
+            for productID, quantity in transactions
+        ]
+
+        dailyProfit[day] = sum(profitList)
+
+    topCategory = findTopCategory(inventory, sales)
+
+    # Set operations
+    allProductIDs = {product[&quot;id&quot;] for product in inventory}
+
+    soldProductIDs = {
+        productID
+        for transactions in sales.values()
+        for productID, quantity in transactions
+    }
+
+    unsoldProducts = allProductIDs - soldProductIDs
+
+    # Total weekly calculations
+    totalRevenue = sum(dailyRevenue.values())
+    totalProfit = sum(dailyProfit.values())
+
+    report = {
+        &quot;dailyRevenue&quot;: dailyRevenue,
+        &quot;dailyProfit&quot;: dailyProfit,
+        &quot;totalRevenue&quot;: totalRevenue,
+        &quot;totalProfit&quot;: totalProfit,
+        &quot;topCategory&quot;: topCategory,
+        &quot;unsoldProducts&quot;: list(unsoldProducts)
+    }
+
+    return report
+
+# MAIN PROGRAM
+if __name__ == &quot;__main__&quot;:
+
+    finalReport = generateReport(inventoryData, salesLog)
+
+    print(&quot;\n===== WEEKLY FINANCIAL REPORT =====&quot;)
+
+    for day, revenue in finalReport[&quot;dailyRevenue&quot;].items():
+
+        print(f&quot;{day}: Revenue = {revenue}&quot;)
+
+    print(&quot;\nDaily Profit:&quot;)
+
+    for day, profit in finalReport[&quot;dailyProfit&quot;].items():
+
+        print(f&quot;{day}: Profit = {profit}&quot;)
+
+    print(&quot;\nTotal Revenue:&quot;, finalReport[&quot;totalRevenue&quot;])
+    print(&quot;Total Profit:&quot;, finalReport[&quot;totalProfit&quot;])
+    print(&quot;Top Category:&quot;, finalReport[&quot;topCategory&quot;])
+    print(&quot;Unsold Product IDs:&quot;, finalReport[&quot;unsoldProducts&quot;])
+
+    # JSON File Handling
+    import json
+
+    with open(&quot;financialReport.json&quot;, &quot;w&quot;) as file:
+        json.dump(finalReport, file, indent=2)
+
+    with open(&quot;financialReport.json&quot;, &quot;r&quot;) as file:
+        loadedReport = json.load(file)
+
+    print(&quot;\nReport successfully loaded:&quot;)
+    print(loadedReport)
+</code></pre>
+<h2 dir="auto">4. Concepts covered in this single program</h2>
+<table dir="auto">
+<thead>
+<tr>
+<th>Concept</th>
+<th>Where it is used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>List</td>
+<td><code dir="ltr">inventoryData</code>, transaction records</td>
+</tr>
+<tr>
+<td>Dictionary</td>
+<td>Inventory records, <code dir="ltr">salesLog</code>, report</td>
+</tr>
+<tr>
+<td>Tuple</td>
+<td><code dir="ltr">(productID, quantity)</code></td>
+</tr>
+<tr>
+<td>Set</td>
+<td>Sold and unsold products</td>
+</tr>
+<tr>
+<td>Nested dictionary</td>
+<td><code dir="ltr">lookupTable</code></td>
+</tr>
+<tr>
+<td>Nested loops</td>
+<td>Category calculations</td>
+</tr>
+<tr>
+<td>Dictionary <code dir="ltr">.items()</code></td>
+<td>Day and transaction traversal</td>
+</tr>
+<tr>
+<td>Dictionary <code dir="ltr">.values()</code></td>
+<td>Total revenue</td>
+</tr>
+<tr>
+<td>List comprehension</td>
+<td>Revenue and profit</td>
+</tr>
+<tr>
+<td>Set comprehension</td>
+<td>Product ID extraction</td>
+</tr>
+<tr>
+<td>Functions</td>
+<td>Four independent functions</td>
+</tr>
+<tr>
+<td><code dir="ltr">max()</code></td>
+<td>Finding top category</td>
+</tr>
+<tr>
+<td><code dir="ltr">sum()</code></td>
+<td>Aggregation</td>
+</tr>
+<tr>
+<td>JSON</td>
+<td>Writing and reading files</td>
+</tr>
+<tr>
+<td><code dir="ltr">if __name__</code></td>
+<td>Main program execution</td>
+</tr>
+</tbody>
+</table>
+<p dir="auto"><strong>Expected results for verification:</strong></p>
+<p dir="auto">Total revenue</p>
+<h1 dir="auto">16,150</h1>
+<p dir="auto">Total profit</p>
+<h1 dir="auto">6,950</h1>
+<p dir="auto">Top category</p>
+<p dir="auto"><strong>Accessories</strong></p>
+<p dir="auto">Unsold product</p>
+<p dir="auto"><strong>106 (Tablet)</strong></p>
+<h2 dir="auto">5. What I want you to understand before moving on</h2>
+<p dir="auto">There are three particularly important patterns in this question.</p>
+<p dir="auto"><strong>1. Nested dictionary access</strong></p>
+<pre dir="ltr"><code dir="ltr" class="language-python">lookupTable[productID][&quot;price&quot;]
+</code></pre>
+<p dir="auto">First access the dictionary using <code dir="ltr">productID</code>, then access the nested dictionary's <code dir="ltr">&quot;price&quot;</code>.</p>
+<p dir="auto"><strong>2. List comprehension with tuple unpacking</strong></p>
+<pre dir="ltr"><code dir="ltr" class="language-python">revenueList = [
+    lookupTable[productID][&quot;price&quot;] * quantity
+    for productID, quantity in transactions
+]
+</code></pre>
+<p dir="auto">This extracts each tuple's two values, performs the calculation and creates a new list.</p>
+<p dir="auto"><strong>3. Nested dictionary traversal</strong></p>
+<pre dir="ltr"><code dir="ltr" class="language-python">for day, transactions in sales.items():
+    for productID, quantity in transactions:
+        print(day, productID, quantity)
+</code></pre>
+<p dir="auto">This is extremely important. Your teacher repeatedly uses nested structures in both the previous final and current assignments.</p>
+<hr />
+<h2 dir="auto">6. Our next step</h2>
+<p dir="auto">I don't want you to just memorize this program. You should be able to modify it when the examiner changes the requirements.</p>
+<p dir="auto">Next, we'll cover <strong>advanced dictionary/list/tuple/set problems</strong>, including:</p>
+<ul dir="auto">
+<li>Nested dictionary traversal with three or more levels.</li>
+<li>Multiple conditions inside nested loops.</li>
+<li>List and dictionary comprehension.</li>
+<li><code dir="ltr">zip()</code> and <code dir="ltr">enumerate()</code>.</li>
+<li>Sorting dictionaries by values.</li>
+<li>Finding duplicates and missing records.</li>
+<li>Debugging code containing exactly one critical error.</li>
+<li>Dry-running complex nested loops.</li>
+</ul>
+<p dir="auto">We'll eventually reach the same style as Assignment 01's nested port data and Assignment 02's regional supply data.</p>
+<p dir="auto"><strong>Our target:</strong> You should be able to solve a new Q2-style problem without looking at a previously memorized solution.</p>
+            
+        </div>
+    </div>
+    
+</div>
+
+
+<div class="conversation-item">
+    <div class="author user">
+        <img alt="You" />
+    </div>
+    <div class="conversation-content-wrapper">
+        
+        <div class="conversation-content">
+            <p class="no-katex" dir="auto">dont ask me jusst go from start till bottom, i will then start prep my self</p>
+            
+        </div>
+    </div>
+    
+</div>
+
+
+<div class="conversation-item">
+    <div class="author assistant">
+        <svg width="41" height="41"><use xlink:href="#chatgpt" /></svg>
+    </div>
+    <div class="conversation-content-wrapper">
+        
+        <div class="conversation-content">
+            <p dir="auto">Understood. No more questions, quizzes, or waiting for your answers. I'll prepare the entire syllabus from the first topic to the last, in the correct order, as a <strong>complete exam-oriented Python codebook</strong>.</p>
+<p dir="auto">You can save this material and study it independently. I'll include difficult, combined programs rather than isolated beginner examples.</p>
+<p dir="auto">I've also checked the actual assignments and final paper. These are the important exam constraints:</p>
+<ul dir="auto">
+<li>Use <code dir="ltr">camelCase</code> for variable and function names.</li>
+<li>No hardcoding results; programs must work when datasets change.</li>
+<li>ML algorithms must be implemented from scratch using Python and NumPy, not Scikit-learn.</li>
+<li>Be prepared for syntax-error identification, nested traversal, dry runs, calculations and complete programs.</li>
+<li>Assignment 01's KPT system, Assignment 02's SehatLink system and Assignment 03's KisanGrid system are major preparation references.</li>
+</ul>
+<p dir="auto">Sources: Fall 2025 final, Q1-Q6; Fall 2026 assignment, Assignments 01-03. fileciteturn4file0 fileciteturn5file0 fileciteturn4file1 fileciteturn5file1</p>
+<h1 dir="auto">Complete PAI final exam preparation codebook</h1>
+<h2 dir="auto">Part 1 - Python fundamentals</h2>
+<p dir="auto">(First)</p>
+<p dir="auto">Data types, collections, nested structures, loops, functions, comprehensions, strings, file handling, JSON, CSV, APIs and exception handling.</p>
+<hr />
+<h2 dir="auto">Part 2 - Object-oriented programming</h2>
+<p dir="auto">Inheritance, composition, encapsulation, polymorphism, method overriding, multiple inheritance and integrated class design.</p>
+<hr />
+<h2 dir="auto">Part 3 - Data analysis and machine learning</h2>
+<p dir="auto">NumPy, Pandas, Matplotlib, Linear Regression, Decision Trees, Gini, Entropy, Information Gain and K-Means.</p>
+<hr />
+<h1 dir="auto">PART 1 - Python fundamentals</h1>
+<h2 dir="auto">1. Python data types and data structures</h2>
+<p dir="auto">You need to be comfortable with:</p>
+<table dir="auto">
+<thead>
+<tr>
+<th>Type</th>
+<th>Properties</th>
+<th>Important operations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="ltr">int</code>, <code dir="ltr">float</code></td>
+<td>Numeric</td>
+<td>Arithmetic, conversion</td>
+</tr>
+<tr>
+<td><code dir="ltr">str</code></td>
+<td>Immutable sequence</td>
+<td>Slicing, split, replace</td>
+</tr>
+<tr>
+<td><code dir="ltr">list</code></td>
+<td>Ordered, mutable</td>
+<td>append, remove, sort</td>
+</tr>
+<tr>
+<td><code dir="ltr">tuple</code></td>
+<td>Ordered, immutable</td>
+<td>Indexing, unpacking</td>
+</tr>
+<tr>
+<td><code dir="ltr">dict</code></td>
+<td>Key-value pairs</td>
+<td>items, values, get</td>
+</tr>
+<tr>
+<td><code dir="ltr">set</code></td>
+<td>Unique elements</td>
+<td>Union, intersection, difference</td>
+</tr>
+</tbody>
+</table>
+<h3 dir="auto">Master example: nested data structures</h3>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+students = [
+    {
+        &quot;id&quot;: 101,
+        &quot;name&quot;: &quot;Ali&quot;,
+        &quot;department&quot;: &quot;AI&quot;,
+        &quot;marks&quot;: {
+            &quot;Python&quot;: 85,
+            &quot;Math&quot;: 90,
+            &quot;Statistics&quot;: 78
+        },
+        &quot;skills&quot;: {&quot;Python&quot;, &quot;NumPy&quot;, &quot;Pandas&quot;}
+    },
+    {
+        &quot;id&quot;: 102,
+        &quot;name&quot;: &quot;Sara&quot;,
+        &quot;department&quot;: &quot;CS&quot;,
+        &quot;marks&quot;: {
+            &quot;Python&quot;: 92,
+            &quot;Math&quot;: 88,
+            &quot;Statistics&quot;: 95
+        },
+        &quot;skills&quot;: {&quot;Python&quot;, &quot;Java&quot;, &quot;SQL&quot;}
+    },
+    {
+        &quot;id&quot;: 103,
+        &quot;name&quot;: &quot;Ahmed&quot;,
+        &quot;department&quot;: &quot;AI&quot;,
+        &quot;marks&quot;: {
+            &quot;Python&quot;: 65,
+            &quot;Math&quot;: 75,
+            &quot;Statistics&quot;: 80
+        },
+        &quot;skills&quot;: {&quot;Python&quot;, &quot;C++&quot;}
+    }
+}
+
+# Access nested values
+print(students[0][&quot;marks&quot;][&quot;Python&quot;])
+
+# Traverse all students and subjects
+for student in students:
+    print(student[&quot;name&quot;])
+
+    for subject, marks in student[&quot;marks&quot;].items():
+        print(subject, marks)
+
+# Find average marks of each student
+for student in students:
+    marks = student[&quot;marks&quot;].values()
+    average = sum(marks) / len(marks)
+
+    print(student[&quot;name&quot;], average)
+
+# Find students with average &gt;= 80
+highPerformers = []
+
+for student in students:
+    average = sum(student[&quot;marks&quot;].values()) / 3
+
+    if average &gt;= 80:
+        highPerformers.append(student[&quot;name&quot;])
+
+print(highPerformers)
+
+# Create dictionary using ID as key
+studentLookup = {
+    student[&quot;id&quot;]: student
+    for student in students
+}
+
+print(studentLookup[102][&quot;name&quot;])
+
+# Extract all unique skills
+allSkills = set()
+
+for student in students:
+    allSkills.update(student[&quot;skills&quot;])
+
+print(allSkills)
+
+# Common skills
+commonSkills = (
+    students[0][&quot;skills&quot;] &amp;
+    students[1][&quot;skills&quot;]
+)
+
+# Skills of first student not second
+uniqueSkills = (
+    students[0][&quot;skills&quot;] -
+    students[1][&quot;skills&quot;]
+)
+
+print(commonSkills)
+print(uniqueSkills)
+</code></pre>
+<h2 dir="auto">2. Lists, tuples and dictionaries - advanced operations</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+numbers = [45, 12, 78, 12, 90, 34, 45, 12]
+
+# Remove duplicates while preserving order
+uniqueNumbers = list(dict.fromkeys(numbers))
+
+# Frequency dictionary
+frequency = {}
+
+for number in numbers:
+    frequency[number] = frequency.get(number, 0) + 1
+
+print(frequency)
+
+# Sort dictionary by values
+sortedFrequency = dict(
+    sorted(
+        frequency.items(),
+        key=lambda item: item[1],
+        reverse=True
+    )
+)
+
+print(sortedFrequency)
+
+# Second largest distinct number
+uniqueSorted = sorted(set(numbers))
+
+if len(uniqueSorted) &gt;= 2:
+    print(uniqueSorted[-2])
+
+# Separate even and odd
+evenNumbers = [n for n in numbers if n % 2 == 0]
+oddNumbers = [n for n in numbers if n % 2 != 0]
+
+# Dictionary filtering
+marks = {
+    &quot;Ali&quot;: 85,
+    &quot;Sara&quot;: 92,
+    &quot;Ahmed&quot;: 65,
+    &quot;Usman&quot;: 78
+}
+
+passedStudents = {
+    name: score
+    for name, score in marks.items()
+    if score &gt;= 75
+}
+
+print(passedStudents)
+
+# Dictionary merging
+dict1 = {&quot;A&quot;: 10, &quot;B&quot;: 20}
+dict2 = {&quot;C&quot;: 30, &quot;D&quot;: 40}
+
+merged = {**dict1, **dict2}
+
+# Tuple unpacking
+record = (&quot;Ali&quot;, 21, &quot;AI&quot;)
+
+name, age, department = record
+
+print(name, age, department)
+
+# zip
+names = [&quot;Ali&quot;, &quot;Sara&quot;, &quot;Ahmed&quot;]
+scores = [85, 92, 65]
+
+result = dict(zip(names, scores))
+
+# enumerate
+for index, name in enumerate(names):
+    print(index, name)
+
+# Nested comprehension
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+
+flattened = [
+    value
+    for row in matrix
+    for value in row
+]
+
+print(flattened)
+</code></pre>
+<h2 dir="auto">3. Functions - advanced patterns</h2>
+<p dir="auto">Important: parameters, arguments, default arguments, keyword arguments, <code dir="ltr">*args</code>, <code dir="ltr">**kwargs</code>, return values, local/global scope and lambda.</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+# Positional arguments
+def calculateTotal(price, quantity):
+    return price * quantity
+
+# Default arguments
+def calculateDiscount(price, discount=10):
+    return price - (price * discount / 100)
+
+# Keyword arguments
+print(calculateDiscount(price=1000, discount=20))
+
+# Variable positional arguments
+def calculateAverage(*marks):
+    return sum(marks) / len(marks)
+
+print(calculateAverage(80, 90, 70, 85))
+
+# Variable keyword arguments
+def displayStudent(**details):
+
+    for key, value in details.items():
+        print(key, value)
+
+displayStudent(
+    name=&quot;Ali&quot;,
+    age=20,
+    department=&quot;AI&quot;
+)
+
+# Function returning multiple values
+def analyzeNumbers(numbers):
+
+    return (
+        min(numbers),
+        max(numbers),
+        sum(numbers) / len(numbers)
+    )
+
+minimum, maximum, average = analyzeNumbers([10, 20, 30, 40])
+
+print(minimum, maximum, average)
+
+# Function accepting another function
+def applyOperation(numbers, operation):
+
+    return [operation(n) for n in numbers]
+
+squared = applyOperation(
+    [1, 2, 3, 4],
+    lambda x: x ** 2
+)
+
+print(squared)
+
+# Recursive function
+def factorial(n):
+
+    if n &lt;= 1:
+        return 1
+
+    return n * factorial(n - 1)
+
+print(factorial(5))
+
+# Scope
+globalCount = 10
+
+def updateCount():
+
+    localCount = 5
+
+    return globalCount + localCount
+
+print(updateCount())
+</code></pre>
+<h2 dir="auto">4. List, dictionary and set comprehensions</h2>
+<p dir="auto">These are especially important because the past paper explicitly required list comprehension, while your assignments use nested traversal.</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+# Basic list comprehension
+squares = [n ** 2 for n in numbers]
+
+# Conditional comprehension
+evens = [n for n in numbers if n % 2 == 0]
+
+# If-else comprehension
+labels = [
+    &quot;Even&quot; if n % 2 == 0 else &quot;Odd&quot;
+    for n in numbers
+]
+
+# Nested list comprehension
+matrix = [[i * j for j in range(1, 4)]
+          for i in range(1, 4)]
+
+# Dictionary comprehension
+squareDict = {n: n ** 2 for n in numbers}
+
+# Filtered dictionary
+filteredDict = {
+    n: n ** 2
+    for n in numbers
+    if n &gt; 5
+}
+
+# Set comprehension
+uniqueSquares = {n ** 2 for n in numbers}
+
+# Nested comprehension over dictionary
+sales = {
+    &quot;Monday&quot;: [(101, 2), (102, 5)],
+    &quot;Tuesday&quot;: [(101, 3), (103, 4)]
+}
+
+allProductIDs = {
+    productID
+    for transactions in sales.values()
+    for productID, quantity in transactions
+}
+
+print(allProductIDs)
+</code></pre>
+<h2 dir="auto">5. Strings and text processing</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+text = &quot;Python Programming for Artificial Intelligence&quot;
+
+# String operations
+print(text.lower())
+print(text.upper())
+print(text.title())
+print(text.replace(&quot;Python&quot;, &quot;Advanced Python&quot;))
+
+# Splitting
+words = text.split()
+
+# Joining
+newText = &quot;-&quot;.join(words)
+
+# Word frequency
+wordFrequency = {}
+
+for word in words:
+
+    word = word.lower()
+
+    wordFrequency[word] = wordFrequency.get(word, 0) + 1
+
+print(wordFrequency)
+
+# Character frequency
+charFrequency = {}
+
+for char in text.lower():
+
+    if char.isalpha():
+        charFrequency[char] = charFrequency.get(char, 0) + 1
+
+print(charFrequency)
+
+# Remove punctuation
+import string
+
+cleanText = text.translate(
+    str.maketrans(&quot;&quot;, &quot;&quot;, string.punctuation)
+)
+
+# Palindrome
+def isPalindrome(word):
+
+    word = word.lower().replace(&quot; &quot;, &quot;&quot;)
+
+    return word == word[::-1]
+
+print(isPalindrome(&quot;Never odd or even&quot;))
+
+# Find longest word
+longestWord = max(words, key=len)
+
+print(longestWord)
+</code></pre>
+<h2 dir="auto">6. File handling - TXT, CSV and JSON</h2>
+<h3 dir="auto">A. Text files</h3>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+# Writing
+with open(&quot;students.txt&quot;, &quot;w&quot;) as file:
+
+    file.write(&quot;Ali,85\n&quot;)
+    file.write(&quot;Sara,92\n&quot;)
+    file.write(&quot;Ahmed,65\n&quot;)
+
+# Reading entire file
+with open(&quot;students.txt&quot;, &quot;r&quot;) as file:
+
+    content = file.read()
+
+print(content)
+
+# Reading line by line
+with open(&quot;students.txt&quot;, &quot;r&quot;) as file:
+
+    for line in file:
+
+        name, marks = line.strip().split(&quot;,&quot;)
+
+        print(name, int(marks))
+
+# Append
+with open(&quot;students.txt&quot;, &quot;a&quot;) as file:
+
+    file.write(&quot;Usman,78\n&quot;)
+</code></pre>
+<h3 dir="auto">B. CSV files</h3>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import csv
+
+students = [
+    [&quot;Name&quot;, &quot;Marks&quot;, &quot;Department&quot;],
+    [&quot;Ali&quot;, 85, &quot;AI&quot;],
+    [&quot;Sara&quot;, 92, &quot;CS&quot;],
+    [&quot;Ahmed&quot;, 65, &quot;AI&quot;]
+]
+
+# Write CSV
+with open(&quot;students.csv&quot;, &quot;w&quot;, newline=&quot;&quot;) as file:
+
+    writer = csv.writer(file)
+
+    writer.writerows(students)
+
+# Read CSV
+with open(&quot;students.csv&quot;, &quot;r&quot;) as file:
+
+    reader = csv.DictReader(file)
+
+    for row in reader:
+
+        print(row[&quot;Name&quot;], row[&quot;Marks&quot;])
+</code></pre>
+<h3 dir="auto">C. JSON serialization and deserialization</h3>
+<p dir="auto">This is directly relevant to Assignment 01's KPT payload and JSON serialization errors.</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import json
+
+studentData = {
+    &quot;name&quot;: &quot;Ali&quot;,
+    &quot;age&quot;: 20,
+    &quot;marks&quot;: [85, 90, 78],
+    &quot;skills&quot;: {&quot;Python&quot;, &quot;NumPy&quot;, &quot;Pandas&quot;}
+}
+
+# Convert set to list before serialization
+studentData[&quot;skills&quot;] = sorted(studentData[&quot;skills&quot;])
+
+# Write JSON
+with open(&quot;student.json&quot;, &quot;w&quot;) as file:
+
+    json.dump(studentData, file, indent=2)
+
+# Read JSON
+with open(&quot;student.json&quot;, &quot;r&quot;) as file:
+
+    loadedData = json.load(file)
+
+print(loadedData)
+
+# Convert Python object into JSON string
+jsonString = json.dumps(studentData, indent=2)
+
+# Convert JSON string into Python object
+pythonObject = json.loads(jsonString)
+
+print(pythonObject)
+</code></pre>
+<p dir="auto"><strong>Important exam distinction:</strong></p>
+<table dir="auto">
+<thead>
+<tr>
+<th>Function</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="ltr">json.dump()</code></td>
+<td>Python object → JSON file</td>
+</tr>
+<tr>
+<td><code dir="ltr">json.dumps()</code></td>
+<td>Python object → JSON string</td>
+</tr>
+<tr>
+<td><code dir="ltr">json.load()</code></td>
+<td>JSON file → Python object</td>
+</tr>
+<tr>
+<td><code dir="ltr">json.loads()</code></td>
+<td>JSON string → Python object</td>
+</tr>
+</tbody>
+</table>
+<p dir="auto">Remember: Python sets are not JSON serializable. Convert them into lists first.</p>
+<h2 dir="auto">7. Exception handling</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+def divideNumbers(a, b):
+
+    try:
+
+        result = a / b
+
+        return result
+
+    except ZeroDivisionError:
+
+        print(&quot;Cannot divide by zero&quot;)
+
+    except TypeError:
+
+        print(&quot;Invalid data types&quot;)
+
+    finally:
+
+        print(&quot;Operation completed&quot;)
+
+print(divideNumbers(10, 2))
+
+# File exception handling
+def readFile(fileName):
+
+    try:
+
+        with open(fileName, &quot;r&quot;) as file:
+
+            return file.read()
+
+    except FileNotFoundError:
+
+        print(&quot;File does not exist&quot;)
+
+    except PermissionError:
+
+        print(&quot;Permission denied&quot;)
+
+    return None
+</code></pre>
+<h2 dir="auto">8. APIs and JSON responses</h2>
+<p dir="auto">This is directly from Assignment 01, Task 1A.</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import requests
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+def fetchPortPayload(endpointUrl):
+
+    apiKey = os.getenv(&quot;KPT_API_KEY&quot;)
+
+    if not apiKey:
+        print(&quot;API key missing&quot;)
+        return None
+
+    try:
+
+        response = requests.get(
+            endpointUrl,
+            headers={&quot;Authorization&quot;: f&quot;Bearer {apiKey}&quot;},
+            timeout=10
+        )
+
+        response.raise_for_status()
+
+        payload = response.json()
+
+        if payload.get(&quot;status&quot;) == &quot;success&quot;:
+
+            return payload
+
+        print(payload.get(&quot;reason&quot;, &quot;Unknown API error&quot;))
+
+    except requests.exceptions.Timeout:
+
+        print(&quot;Request timed out&quot;)
+
+    except requests.exceptions.ConnectionError:
+
+        print(&quot;Connection failed&quot;)
+
+    except requests.exceptions.HTTPError as error:
+
+        print(&quot;HTTP error:&quot;, error)
+
+    except requests.exceptions.RequestException as error:
+
+        print(&quot;Request error:&quot;, error)
+
+    except ValueError:
+
+        print(&quot;Invalid JSON response&quot;)
+
+    return None
+</code></pre>
+<h2 dir="auto">9. Complete integrated Part 1 challenge</h2>
+<p dir="auto">This combines the most important concepts: nested data, sets, tuples, functions, comprehensions, sorting, file handling and dynamic calculations.</p>
+<p dir="auto">(Advanced exam-level)</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import json
+
+warehouseData = [
+    {
+        &quot;warehouseId&quot;: &quot;W01&quot;,
+        &quot;region&quot;: &quot;Sindh&quot;,
+        &quot;products&quot;: [
+            {&quot;productId&quot;: 101, &quot;name&quot;: &quot;Laptop&quot;, &quot;stock&quot;: 40, &quot;price&quot;: 1200},
+            {&quot;productId&quot;: 102, &quot;name&quot;: &quot;Mouse&quot;, &quot;stock&quot;: 100, &quot;price&quot;: 25}
+        ]
+    },
+    {
+        &quot;warehouseId&quot;: &quot;W02&quot;,
+        &quot;region&quot;: &quot;Punjab&quot;,
+        &quot;products&quot;: [
+            {&quot;productId&quot;: 101, &quot;name&quot;: &quot;Laptop&quot;, &quot;stock&quot;: 30, &quot;price&quot;: 1200},
+            {&quot;productId&quot;: 103, &quot;name&quot;: &quot;Monitor&quot;, &quot;stock&quot;: 20, &quot;price&quot;: 300}
+        ]
+    },
+    {
+        &quot;warehouseId&quot;: &quot;W03&quot;,
+        &quot;region&quot;: &quot;Sindh&quot;,
+        &quot;products&quot;: [
+            {&quot;productId&quot;: 102, &quot;name&quot;: &quot;Mouse&quot;, &quot;stock&quot;: 50, &quot;price&quot;: 25},
+            {&quot;productId&quot;: 104, &quot;name&quot;: &quot;Keyboard&quot;, &quot;stock&quot;: 15, &quot;price&quot;: 50}
+        ]
+    }
+]
+
+orders = [
+    (&quot;W01&quot;, 101, 5),
+    (&quot;W01&quot;, 102, 10),
+    (&quot;W02&quot;, 103, 4),
+    (&quot;W03&quot;, 102, 20),
+    (&quot;W02&quot;, 101, 8)
+]
+
+def createProductLookup(warehouses):
+
+    lookup = {}
+
+    for warehouse in warehouses:
+
+        for product in warehouse[&quot;products&quot;]:
+
+            productId = product[&quot;productId&quot;]
+
+            if productId not in lookup:
+
+                lookup[productId] = {
+                    &quot;name&quot;: product[&quot;name&quot;],
+                    &quot;price&quot;: product[&quot;price&quot;],
+                    &quot;totalStock&quot;: 0,
+                    &quot;warehouses&quot;: set()
+                }
+
+            lookup[productId][&quot;totalStock&quot;] += product[&quot;stock&quot;]
+
+            lookup[productId][&quot;warehouses&quot;].add(
+                warehouse[&quot;warehouseId&quot;]
+            )
+
+    return lookup
+
+def calculateOrderRevenue(orders, lookup):
+
+    revenueByWarehouse = {}
+
+    for warehouseId, productId, quantity in orders:
+
+        price = lookup[productId][&quot;price&quot;]
+
+        revenue = price * quantity
+
+        revenueByWarehouse[warehouseId] = (
+            revenueByWarehouse.get(warehouseId, 0) + revenue
+        )
+
+    return revenueByWarehouse
+
+def calculateRegionalStock(warehouses):
+
+    regionalStock = {}
+
+    for warehouse in warehouses:
+
+        region = warehouse[&quot;region&quot;]
+
+        regionalStock[region] = regionalStock.get(region, 0)
+
+        for product in warehouse[&quot;products&quot;]:
+
+            regionalStock[region] += product[&quot;stock&quot;]
+
+    return regionalStock
+
+def generateWarehouseReport(warehouses, orders):
+
+    lookup = createProductLookup(warehouses)
+
+    revenue = calculateOrderRevenue(orders, lookup)
+
+    stock = calculateRegionalStock(warehouses)
+
+    soldProducts = {
+        productId
+        for warehouseId, productId, quantity in orders
+    }
+
+    allProducts = set(lookup.keys())
+
+    unsoldProducts = allProducts - soldProducts
+
+    lowStock = {
+        productId: data[&quot;totalStock&quot;]
+        for productId, data in lookup.items()
+        if data[&quot;totalStock&quot;] &lt; 50
+    }
+
+    totalRevenue = sum(revenue.values())
+
+    report = {
+        &quot;revenueByWarehouse&quot;: revenue,
+        &quot;regionalStock&quot;: stock,
+        &quot;unsoldProducts&quot;: sorted(unsoldProducts),
+        &quot;lowStockProducts&quot;: lowStock,
+        &quot;totalRevenue&quot;: totalRevenue
+    }
+
+    return report
+
+report = generateWarehouseReport(warehouseData, orders)
+
+print(report)
+
+with open(&quot;warehouseReport.json&quot;, &quot;w&quot;) as file:
+
+    json.dump(report, file, indent=2)
+</code></pre>
+<p dir="auto">This is the type of problem that prepares you for the combination of nested traversal and conditional aggregation in your assignments.</p>
+<hr />
+<h1 dir="auto">PART 2 - Object-Oriented Programming</h1>
+<p dir="auto">Your Fall 2025 Q3 is particularly important. It tests a combination of inheritance, composition, private attributes, object creation, searching and aggregation.</p>
+<p dir="auto">Assignment 01 adds multiple inheritance and internally created objects.</p>
+<h2 dir="auto">10. Classes, objects and constructors</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+class Student:
+
+    university = &quot;FAST NUCES&quot;
+
+    def __init__(self, name, rollNo, cgpa):
+
+        self.name = name
+        self.rollNo = rollNo
+        self.cgpa = cgpa
+
+    def displayInfo(self):
+
+        print(self.name, self.rollNo, self.cgpa)
+
+student1 = Student(&quot;Ali&quot;, &quot;25K001&quot;, 3.8)
+student2 = Student(&quot;Sara&quot;, &quot;25K002&quot;, 3.9)
+
+student1.displayInfo()
+
+print(Student.university)
+</code></pre>
+<h2 dir="auto">11. Encapsulation and private attributes</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+class BankAccount:
+
+    def __init__(self, accountHolder, balance):
+
+        self.accountHolder = accountHolder
+        self.__balance = balance
+
+    def deposit(self, amount):
+
+        if amount &gt; 0:
+
+            self.__balance += amount
+
+    def withdraw(self, amount):
+
+        if 0 &lt; amount &lt;= self.__balance:
+
+            self.__balance -= amount
+
+        else:
+
+            print(&quot;Insufficient balance&quot;)
+
+    def getBalance(self):
+
+        return self.__balance
+
+account = BankAccount(&quot;Ali&quot;, 50000)
+
+account.deposit(10000)
+account.withdraw(15000)
+
+print(account.getBalance())
+</code></pre>
+<p dir="auto">Remember:</p>
+<ul dir="auto">
+<li><code dir="ltr">self.balance</code>: public attribute.</li>
+<li><code dir="ltr">self._balance</code>: conventionally protected.</li>
+<li><code dir="ltr">self.__balance</code>: name-mangled private attribute.</li>
+</ul>
+<p dir="auto">Use methods to access or modify private data.</p>
+<h2 dir="auto">12. Inheritance - Is-A relationship</h2>
+<p dir="auto">A child class inherits attributes and methods from its parent.</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+class Person:
+
+    def __init__(self, name, email):
+
+        self.name = name
+        self.email = email
+
+    def displayInfo(self):
+
+        print(self.name, self.email)
+
+class Student(Person):
+
+    def __init__(self, name, email, studentId, semester):
+
+        super().__init__(name, email)
+
+        self.studentId = studentId
+        self.semester = semester
+
+    def displayInfo(self):
+
+        super().displayInfo()
+
+        print(self.studentId, self.semester)
+
+class Employee(Person):
+
+    def __init__(self, name, email, employeeId, salary, tax):
+
+        super().__init__(name, email)
+
+        self.employeeId = employeeId
+        self.__salary = salary
+        self.__tax = tax
+
+    def getNetSalary(self):
+
+        return self.__salary * (1 - self.__tax)
+
+student = Student(&quot;Ali&quot;, &quot;ali@gmail.com&quot;, &quot;25K001&quot;, 3)
+
+employee = Employee(
+    &quot;Ahmed&quot;,
+    &quot;ahmed@gmail.com&quot;,
+    &quot;EMP001&quot;,
+    150000,
+    0.15
+)
+
+student.displayInfo()
+
+print(employee.getNetSalary())
+</code></pre>
+<h2 dir="auto">13. Composition - Has-A relationship</h2>
+<p dir="auto">Composition means one object owns or contains another object.</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+class Engine:
+
+    def __init__(self, horsepower):
+
+        self.horsepower = horsepower
+
+    def start(self):
+
+        print(&quot;Engine started&quot;)
+
+class Car:
+
+    def __init__(self, brand, horsepower):
+
+        self.brand = brand
+
+        # Car creates and owns its Engine
+        self.engine = Engine(horsepower)
+
+    def startCar(self):
+
+        self.engine.start()
+
+        print(self.brand, &quot;is ready&quot;)
+
+car = Car(&quot;Toyota&quot;, 150)
+
+car.startCar()
+</code></pre>
+<p dir="auto"><strong>Important difference:</strong></p>
+<p dir="auto"><strong>Inheritance (Is-A)</strong></p>
+<p dir="auto">Person</p>
+<p dir="auto">Student</p>
+<p dir="auto">Student IS A Person.</p>
+<hr />
+<p dir="auto"><strong>Composition (Has-A)</strong></p>
+<p dir="auto">Car</p>
+<p dir="auto">Engine</p>
+<p dir="auto">Car HAS AN Engine.</p>
+<h2 dir="auto">14. Polymorphism and method overriding</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+class Animal:
+
+    def makeSound(self):
+
+        print(&quot;Animal makes a sound&quot;)
+
+class Dog(Animal):
+
+    def makeSound(self):
+
+        print(&quot;Dog barks&quot;)
+
+class Cat(Animal):
+
+    def makeSound(self):
+
+        print(&quot;Cat meows&quot;)
+
+animals = [
+    Dog(),
+    Cat(),
+    Animal()
+]
+
+for animal in animals:
+
+    animal.makeSound()
+</code></pre>
+<p dir="auto">The same method call produces different behavior depending on the actual object.</p>
+<h2 dir="auto">15. Multiple inheritance</h2>
+<p dir="auto">This is important because Assignment 01 uses:</p>
+<p dir="auto"><code dir="ltr">CommercialTerminal(SmartBerth, LicensedOperator)</code></p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+class SmartBerth:
+
+    def __init__(self, berthCode, maxLoadTons):
+
+        self.berthCode = berthCode
+        self.maxLoadTons = maxLoadTons
+
+    def operateBerth(self):
+
+        print(&quot;Operating berth:&quot;, self.berthCode)
+
+    def liftCargo(self):
+
+        print(f&quot;Lifting up to {self.maxLoadTons}T&quot;)
+
+class LicensedOperator:
+
+    def __init__(self, permitId):
+
+        self.permitId = permitId
+
+    def verifyPermit(self):
+
+        print(&quot;Permit authorized:&quot;, self.permitId)
+
+class CommercialTerminal(SmartBerth, LicensedOperator):
+
+    def __init__(self, berthCode, permitId, maxLoadTons):
+
+        SmartBerth.__init__(
+            self,
+            berthCode,
+            maxLoadTons
+        )
+
+        LicensedOperator.__init__(
+            self,
+            permitId
+        )
+
+    def runShift(self):
+
+        self.verifyPermit()
+
+        self.operateBerth()
+
+terminal = CommercialTerminal(
+    &quot;KPT-EW1&quot;,
+    &quot;PORT-88K&quot;,
+    60
+)
+
+terminal.runShift()
+</code></pre>
+<h2 dir="auto">16. Complete integrated OOP problem</h2>
+<p dir="auto">This combines inheritance, composition, encapsulation, polymorphism, object creation, dictionaries and lambda.</p>
+<p dir="auto">(Past-paper Q3 + Assignment 01)</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+class Person:
+
+    def __init__(self, name, email):
+
+        self.name = name
+        self.email = email
+
+class Student(Person):
+
+    def __init__(self, name, email, studentId, semester):
+
+        super().__init__(name, email)
+
+        self.studentId = studentId
+        self.semester = semester
+
+class Employee(Person):
+
+    def __init__(self, name, email, employeeId, salary, taxRate):
+
+        super().__init__(name, email)
+
+        self.employeeId = employeeId
+        self.__salary = salary
+        self.__taxRate = taxRate
+
+    def getNetSalary(self):
+
+        return self.__salary * (1 - self.__taxRate)
+
+class TeachingAssistant(Student, Employee):
+
+    def __init__(
+        self,
+        name,
+        email,
+        studentId,
+        semester,
+        employeeId,
+        salary,
+        taxRate
+    ):
+
+        Student.__init__(
+            self,
+            name,
+            email,
+            studentId,
+            semester
+        )
+
+        Employee.__init__(
+            self,
+            name,
+            email,
+            employeeId,
+            salary,
+            taxRate
+        )
+
+    def displayInfo(self):
+
+        print(self.name)
+        print(self.studentId)
+        print(self.employeeId)
+        print(self.getNetSalary())
+
+class Lab:
+
+    def __init__(self, labName):
+
+        self.labName = labName
+
+        # Stores references to existing people
+        self.members = []
+
+    def addMember(self, person):
+
+        self.members.append(person)
+
+    def calculateTotalCost(self):
+
+        salaries = [
+            member.getNetSalary()
+            for member in self.members
+            if isinstance(member, Employee)
+        ]
+
+        return sum(salaries)
+
+# Create objects
+universityDirectory = {}
+
+student = Student(
+    &quot;Ali&quot;, &quot;ali@gmail.com&quot;, &quot;ST01&quot;, 3
+)
+
+employee = Employee(
+    &quot;Ahmed&quot;, &quot;ahmed@gmail.com&quot;, &quot;EMP01&quot;, 150000, 0.15
+)
+
+ta = TeachingAssistant(
+    &quot;Sara&quot;,
+    &quot;sara@gmail.com&quot;,
+    &quot;ST02&quot;,
+    4,
+    &quot;EMP02&quot;,
+    25000,
+    0.05
+)
+
+# Store by primary ID
+universityDirectory[student.studentId] = student
+
+universityDirectory[employee.employeeId] = employee
+
+universityDirectory[ta.studentId] = ta
+
+# Create lab
+lab = Lab(&quot;AI Lab&quot;)
+
+lab.addMember(employee)
+lab.addMember(ta)
+
+# Search by email
+findByEmail = lambda directory, email: next(
+    (
+        person
+        for person in directory.values()
+        if person.email == email
+    ),
+    None
+)
+
+result = findByEmail(universityDirectory, &quot;sara@gmail.com&quot;)
+
+if result:
+    result.displayInfo()
+
+print(&quot;Lab salary cost:&quot;, lab.calculateTotalCost())
+</code></pre>
+<p dir="auto"><strong>OOP concepts you must recognize in an exam:</strong></p>
+<table dir="auto">
+<thead>
+<tr>
+<th>Requirement in question</th>
+<th>Concept</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Student is a Person</td>
+<td>Inheritance</td>
+</tr>
+<tr>
+<td>Car contains Engine</td>
+<td>Composition</td>
+</tr>
+<tr>
+<td>Salary must not be accessed directly</td>
+<td>Encapsulation</td>
+</tr>
+<tr>
+<td>Child defines same method</td>
+<td>Overriding</td>
+</tr>
+<tr>
+<td>Same call, different behavior</td>
+<td>Polymorphism</td>
+</tr>
+<tr>
+<td>Two parent classes</td>
+<td>Multiple inheritance</td>
+</tr>
+<tr>
+<td><code dir="ltr">super()</code></td>
+<td>Parent initialization/method access</td>
+</tr>
+<tr>
+<td>Class contains a list of objects</td>
+<td>Aggregation/composition depending on ownership</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 dir="auto">PART 3 - NumPy, Pandas, Matplotlib and ML</h1>
+<p dir="auto">This is the largest and most calculation-heavy part of your preparation.</p>
+<h1 dir="auto">17. NumPy</h1>
+<h2 dir="auto">Array creation and manipulation</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import numpy as np
+
+arr = np.array([10, 20, 30, 40, 50])
+
+# Array properties
+print(arr.shape)
+print(arr.ndim)
+print(arr.size)
+print(arr.dtype)
+
+# Creation
+zeros = np.zeros((3, 3))
+ones = np.ones((2, 4))
+identity = np.eye(3)
+
+sequence = np.arange(0, 10, 2)
+
+linearValues = np.linspace(0, 10, 5)
+
+# Reshape
+matrix = np.arange(1, 10).reshape(3, 3)
+
+# Indexing
+print(matrix[0, 1])
+print(matrix[:, 1])
+print(matrix[1, :])
+
+# Boolean masking
+numbers = np.array([10, 20, 30, 40, 50])
+
+filtered = numbers[numbers &gt; 25]
+
+# Vectorized calculations
+squared = numbers ** 2
+
+# Statistical operations
+print(np.mean(numbers))
+print(np.median(numbers))
+print(np.std(numbers))
+print(np.var(numbers))
+print(np.sum(numbers))
+print(np.max(numbers))
+print(np.min(numbers))
+
+# Axis operations
+print(np.sum(matrix, axis=0))
+print(np.sum(matrix, axis=1))
+
+# Matrix operations
+A = np.array([[1, 2], [3, 4]])
+B = np.array([[5, 6], [7, 8]])
+
+print(A + B)
+print(A * B)
+print(A @ B)
+print(np.dot(A, B))
+print(np.transpose(A))
+</code></pre>
+<h2 dir="auto">18. NumPy advanced: normalization and missing values</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import numpy as np
+
+data = np.array([
+    [10, 100],
+    [20, 200],
+    [30, 300],
+    [40, 400]
+], dtype=float)
+
+# Min-Max normalization
+minimum = np.min(data, axis=0)
+maximum = np.max(data, axis=0)
+
+normalized = (data - minimum) / (maximum - minimum)
+
+print(normalized)
+
+# Standardization
+mean = np.mean(data, axis=0)
+std = np.std(data, axis=0)
+
+standardized = (data - mean) / std
+
+print(standardized)
+
+# Missing values
+arr = np.array([10, 20, np.nan, 40, 50])
+
+print(np.isnan(arr))
+
+meanValue = np.nanmean(arr)
+
+arr[np.isnan(arr)] = meanValue
+
+print(arr)
+</code></pre>
+<hr />
+<h1 dir="auto">19. Pandas</h1>
+<p dir="auto">Your previous final's Q4 and Assignment 01/02 contain the most important Pandas patterns.</p>
+<h2 dir="auto">Creating DataFrames and Series</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import pandas as pd
+import numpy as np
+
+data = {
+    &quot;name&quot;: [&quot;Ali&quot;, &quot;Sara&quot;, &quot;Ahmed&quot;, &quot;Usman&quot;, &quot;Fatima&quot;],
+    &quot;department&quot;: [&quot;AI&quot;, &quot;CS&quot;, &quot;AI&quot;, &quot;CS&quot;, &quot;AI&quot;],
+    &quot;age&quot;: [20, 21, 19, np.nan, 22],
+    &quot;salary&quot;: [60000, 75000, 50000, 80000, np.nan],
+    &quot;workHours&quot;: [40, 45, 35, 50, 42],
+    &quot;satisfaction&quot;: [&quot;High&quot;, &quot;Medium&quot;, &quot;Low&quot;, &quot;High&quot;, &quot;Medium&quot;]
+}
+
+df = pd.DataFrame(data)
+
+# Series
+names = df[&quot;name&quot;]
+
+# Data inspection
+print(df.head())
+print(df.tail())
+print(df.info())
+print(df.describe())
+print(df.shape)
+print(df.columns)
+print(df.dtypes)
+
+# Select columns
+print(df[&quot;name&quot;])
+
+# Multiple columns
+print(df[[&quot;name&quot;, &quot;salary&quot;]])
+
+# loc: label-based
+print(df.loc[0:2, [&quot;name&quot;, &quot;salary&quot;]])
+
+# iloc: position-based
+print(df.iloc[0:3, 0:3])
+
+# Filtering
+highSalary = df[df[&quot;salary&quot;] &gt; 60000]
+
+# Multiple conditions
+filtered = df[
+    (df[&quot;age&quot;] &gt;= 20) &amp;
+    (df[&quot;department&quot;] == &quot;AI&quot;)
+]
+
+# Sorting
+sortedDf = df.sort_values(
+    by=&quot;salary&quot;,
+    ascending=False
+)
+
+# Add a column
+df[&quot;hourlyRate&quot;] = df[&quot;salary&quot;] / (df[&quot;workHours&quot;] * 52)
+
+# Delete a column
+df.drop(columns=[&quot;hourlyRate&quot;], inplace=True)
+</code></pre>
+<h2 dir="auto">20. Missing values and data cleaning</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import pandas as pd
+import numpy as np
+
+df = pd.DataFrame({
+    &quot;name&quot;: [&quot;Ali&quot;, &quot;Sara&quot;, &quot;Ahmed&quot;, &quot;Usman&quot;],
+    &quot;age&quot;: [20, np.nan, 19, 22],
+    &quot;salary&quot;: [60000, 75000, np.nan, 80000],
+    &quot;department&quot;: [&quot;AI&quot;, &quot;CS&quot;, np.nan, &quot;AI&quot;],
+    &quot;dummy&quot;: [&quot;XX&quot;, &quot;YY&quot;, &quot;ZZ&quot;, &quot;AA&quot;]
+})
+
+# Missing value counts
+print(df.isnull().sum())
+
+# Drop unnecessary column
+df.drop(columns=[&quot;dummy&quot;], inplace=True)
+
+# Mean imputation
+df[&quot;age&quot;] = df[&quot;age&quot;].fillna(df[&quot;age&quot;].mean())
+
+# Median imputation
+df[&quot;salary&quot;] = df[&quot;salary&quot;].fillna(df[&quot;salary&quot;].median())
+
+# Mode imputation
+df[&quot;department&quot;] = df[&quot;department&quot;].fillna(
+    df[&quot;department&quot;].mode()[0]
+)
+
+# Drop rows still containing missing values
+df.dropna(inplace=True)
+
+# Remove duplicates
+df.drop_duplicates(inplace=True)
+
+print(df)
+</code></pre>
+<h2 dir="auto">21. Feature engineering and conditional updates</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import pandas as pd
+
+df = pd.DataFrame({
+    &quot;name&quot;: [&quot;Ali&quot;, &quot;Sara&quot;, &quot;Ahmed&quot;, &quot;Usman&quot;],
+    &quot;age&quot;: [19, 25, 30, 22],
+    &quot;salary&quot;: [50000, 70000, 90000, 60000],
+    &quot;workHours&quot;: [40, 45, 50, 35]
+})
+
+# Create new feature
+df[&quot;hourlyRate&quot;] = (
+    df[&quot;salary&quot;] / (df[&quot;workHours&quot;] * 52)
+)
+
+# Create categorical feature
+df[&quot;seniority&quot;] = &quot;Senior&quot;
+
+df.loc[df[&quot;age&quot;] &lt; 30, &quot;seniority&quot;] = &quot;Junior&quot;
+
+# Conditional filtering
+youngEmployees = df.loc[
+    (df[&quot;age&quot;] &lt; 30) &amp;
+    (df[&quot;salary&quot;] &gt;= 55000)
+]
+
+# Apply
+df[&quot;salaryCategory&quot;] = df[&quot;salary&quot;].apply(
+    lambda x: &quot;High&quot; if x &gt;= 70000 else &quot;Low&quot;
+)
+
+print(df)
+</code></pre>
+<h2 dir="auto">22. GroupBy, aggregation and merging</h2>
+<p dir="auto">These are among the most important Pandas exam operations.</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import pandas as pd
+
+df = pd.DataFrame({
+    &quot;department&quot;: [&quot;AI&quot;, &quot;CS&quot;, &quot;AI&quot;, &quot;CS&quot;, &quot;AI&quot;, &quot;CS&quot;],
+    &quot;name&quot;: [&quot;Ali&quot;, &quot;Sara&quot;, &quot;Ahmed&quot;, &quot;Usman&quot;, &quot;Fatima&quot;, &quot;Bilal&quot;],
+    &quot;salary&quot;: [60000, 70000, 50000, 80000, 90000, 65000],
+    &quot;age&quot;: [20, 22, 19, 25, 30, 21]
+})
+
+# Mean salary by department
+print(df.groupby(&quot;department&quot;)[&quot;salary&quot;].mean())
+
+# Multiple aggregations
+summary = df.groupby(&quot;department&quot;).agg({
+    &quot;salary&quot;: [&quot;mean&quot;, &quot;max&quot;, &quot;min&quot;, &quot;sum&quot;],
+    &quot;age&quot;: [&quot;mean&quot;, &quot;max&quot;]
+})
+
+print(summary)
+
+# Group by multiple columns
+multiGroup = df.groupby(
+    [&quot;department&quot;, &quot;age&quot;]
+)[&quot;salary&quot;].mean()
+
+# Count records
+print(df.groupby(&quot;department&quot;).size())
+
+# Transform: broadcast group average to each row
+df[&quot;departmentAverage&quot;] = (
+    df.groupby(&quot;department&quot;)[&quot;salary&quot;].transform(&quot;mean&quot;)
+)
+
+# Merge
+departments = pd.DataFrame({
+    &quot;department&quot;: [&quot;AI&quot;, &quot;CS&quot;],
+    &quot;manager&quot;: [&quot;Mr. Ali&quot;, &quot;Mr. Ahmed&quot;]
+})
+
+mergedDf = pd.merge(
+    df,
+    departments,
+    on=&quot;department&quot;,
+    how=&quot;left&quot;
+)
+
+print(mergedDf)
+</code></pre>
+<h2 dir="auto">23. Binning using <code dir="ltr">pd.cut()</code></h2>
+<p dir="auto">This appears in Assignment 02 and Assignment 03.</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import pandas as pd
+
+df = pd.DataFrame({
+    &quot;waitMinutes&quot;: [10, 20, 30, 45, 60, 90]
+})
+
+bins = [0, 20, 45, 100]
+
+labels = [&quot;Fast&quot;, &quot;Moderate&quot;, &quot;Delayed&quot;]
+
+df[&quot;waitBand&quot;] = pd.cut(
+    df[&quot;waitMinutes&quot;],
+    bins=bins,
+    labels=labels,
+    right=True
+)
+
+print(df)
+</code></pre>
+<p dir="auto">Remember: if you have three intervals, you need three labels. The number of labels must equal the number of bins minus one.</p>
+<hr />
+<h1 dir="auto">24. Matplotlib</h1>
+<p dir="auto">Your final expects four different plots, and your assignments also require multiple subplots.</p>
+<h2 dir="auto">Basic plots</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import matplotlib.pyplot as plt
+
+# Data
+months = [&quot;Jan&quot;, &quot;Feb&quot;, &quot;Mar&quot;, &quot;Apr&quot;]
+sales = [100, 150, 120, 200]
+
+# Line plot
+plt.figure(figsize=(7, 4))
+
+plt.plot(
+    months,
+    sales,
+    marker=&quot;o&quot;,
+    linestyle=&quot;--&quot;,
+    color=&quot;blue&quot;
+)
+
+plt.title(&quot;Monthly Sales&quot;)
+plt.xlabel(&quot;Month&quot;)
+plt.ylabel(&quot;Sales&quot;)
+plt.grid(True)
+
+plt.show()
+
+# Bar plot
+plt.figure(figsize=(7, 4))
+
+plt.bar(months, sales, color=&quot;teal&quot;)
+
+plt.title(&quot;Monthly Sales&quot;)
+plt.xlabel(&quot;Month&quot;)
+plt.ylabel(&quot;Sales&quot;)
+
+plt.show()
+
+# Scatter plot
+plt.figure(figsize=(7, 4))
+
+plt.scatter(
+    [1, 2, 3, 4, 5],
+    [10, 20, 25, 30, 40]
+)
+
+plt.title(&quot;Study Hours vs Marks&quot;)
+plt.xlabel(&quot;Study Hours&quot;)
+plt.ylabel(&quot;Marks&quot;)
+
+plt.show()
+
+# Histogram
+plt.figure(figsize=(7, 4))
+
+plt.hist(
+    [20, 22, 25, 25, 30, 32, 35, 40],
+    bins=5,
+    edgecolor=&quot;black&quot;
+)
+
+plt.title(&quot;Age Distribution&quot;)
+
+plt.show()
+</code></pre>
+<h2 dir="auto">25. Subplots and object-oriented plotting</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import matplotlib.pyplot as plt
+
+x = [1, 2, 3, 4, 5]
+y = [10, 20, 15, 30, 25]
+
+fig, axes = plt.subplots(2, 2, figsize=(10, 7))
+
+# Top-left
+axes[0, 0].plot(x, y, marker=&quot;o&quot;)
+axes[0, 0].set_title(&quot;Line Plot&quot;)
+
+# Top-right
+axes[0, 1].bar(x, y)
+axes[0, 1].set_title(&quot;Bar Plot&quot;)
+
+# Bottom-left
+axes[1, 0].scatter(x, y)
+axes[1, 0].set_title(&quot;Scatter Plot&quot;)
+
+# Bottom-right
+axes[1, 1].hist(y, bins=5, edgecolor=&quot;black&quot;)
+axes[1, 1].set_title(&quot;Histogram&quot;)
+
+plt.tight_layout()
+
+plt.show()
+</code></pre>
+<h2 dir="auto">26. Advanced visualization - past-paper style</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import pandas as pd
+import matplotlib.pyplot as plt
+
+df = pd.DataFrame({
+    &quot;department&quot;: [&quot;AI&quot;, &quot;CS&quot;, &quot;AI&quot;, &quot;CS&quot;, &quot;AI&quot;, &quot;CS&quot;],
+    &quot;salary&quot;: [50000, 60000, 70000, 75000, 90000, 85000],
+    &quot;age&quot;: [20, 22, 25, 28, 30, 35],
+    &quot;workHours&quot;: [40, 42, 45, 38, 50, 48]
+})
+
+# Average salary by department
+salaryByDept = df.groupby(&quot;department&quot;)[&quot;salary&quot;].mean()
+
+fig, axes = plt.subplots(2, 2, figsize=(12, 8))
+
+# 1. Transparent bar plot with dashed edge
+axes[0, 0].bar(
+    salaryByDept.index,
+    salaryByDept.values,
+    facecolor=&quot;none&quot;,
+    edgecolor=&quot;black&quot;,
+    linestyle=&quot;--&quot;,
+    linewidth=1.5
+)
+
+axes[0, 0].set_title(&quot;Average Salary&quot;)
+
+# 2. Scatter plot
+scatter = axes[0, 1].scatter(
+    df[&quot;workHours&quot;],
+    df[&quot;salary&quot;],
+    c=df[&quot;age&quot;],
+    cmap=&quot;coolwarm&quot;,
+    s=100,
+    edgecolor=&quot;black&quot;
+)
+
+fig.colorbar(scatter, ax=axes[0, 1])
+
+axes[0, 1].set_title(&quot;Work Hours vs Salary&quot;)
+
+# 3. Histogram
+axes[1, 0].hist(
+    df[&quot;age&quot;],
+    bins=5,
+    facecolor=&quot;none&quot;,
+    edgecolor=&quot;black&quot;,
+    linestyle=&quot;--&quot;,
+    linewidth=1.5
+)
+
+axes[1, 0].set_title(&quot;Age Distribution&quot;)
+
+# 4. Line plot
+axes[1, 1].plot(
+    df[&quot;age&quot;],
+    df[&quot;salary&quot;],
+    marker=&quot;o&quot;,
+    linestyle=&quot;--&quot;,
+    color=&quot;black&quot;
+)
+
+axes[1, 1].set_title(&quot;Salary vs Age&quot;)
+
+plt.tight_layout()
+
+plt.show()
+</code></pre>
+<hr />
+<h1 dir="auto">27. Machine Learning I - Linear Regression</h1>
+<p dir="auto">Your teacher's assignments explicitly require Linear Regression from scratch.</p>
+<p dir="auto">There are two approaches you must know:</p>
+<ol dir="auto">
+<li>Ordinary Least Squares (OLS): closed-form solution.</li>
+<li>Gradient Descent: iterative solution.</li>
+</ol>
+<h2 dir="auto">A. OLS using NumPy</h2>
+<p dir="auto">The model is:</p>
+<p dir="auto">\[
+\hat y = wx+b
+\]</p>
+<p dir="auto">\[
+w=\frac{\sum(x-\bar{x})(y-\bar{y})}
+{\sum(x-\bar{x})^2}
+\]</p>
+<p dir="auto">\[
+b=\bar{y}-w\bar{x}
+\]</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import numpy as np
+
+xArr = np.array([10, 20, 30, 40, 50], dtype=float)
+
+yArr = np.array([14, 25, 33, 44, 54], dtype=float)
+
+# Means
+xMean = np.mean(xArr)
+yMean = np.mean(yArr)
+
+# Slope
+numerator = np.sum(
+    (xArr - xMean) * (yArr - yMean)
+)
+
+denominator = np.sum(
+    (xArr - xMean) ** 2
+)
+
+olsSlope = numerator / denominator
+
+# Intercept
+olsIntercept = yMean - olsSlope * xMean
+
+# Predictions
+yHat = olsSlope * xArr + olsIntercept
+
+# Errors
+residuals = yArr - yHat
+
+# Metrics
+maeScore = np.mean(np.abs(residuals))
+
+mseScore = np.mean(residuals ** 2)
+
+rmseScore = np.sqrt(mseScore)
+
+ssRes = np.sum(residuals ** 2)
+
+ssTotal = np.sum((yArr - yMean) ** 2)
+
+r2Score = 1 - (ssRes / ssTotal)
+
+print(&quot;Slope:&quot;, olsSlope)
+print(&quot;Intercept:&quot;, olsIntercept)
+print(&quot;Predictions:&quot;, yHat)
+print(&quot;MAE:&quot;, maeScore)
+print(&quot;MSE:&quot;, mseScore)
+print(&quot;RMSE:&quot;, rmseScore)
+print(&quot;R2:&quot;, r2Score)
+</code></pre>
+<h2 dir="auto">B. Gradient Descent from scratch</h2>
+<p dir="auto">You must know the derivatives:</p>
+<p dir="auto">\[
+dw=\frac{-2}{n}\sum x(y-\hat y)
+\]</p>
+<p dir="auto">\[
+db=\frac{-2}{n}\sum(y-\hat y)
+\]</p>
+<p dir="auto">Update rule:</p>
+<p dir="auto">\[
+w_{\text{new}}=w-\alpha dw
+\]</p>
+<p dir="auto">\[
+b_{\text{new}}=b-\alpha db
+\]</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import numpy as np
+import matplotlib.pyplot as plt
+
+def trainLinearRegression(
+    xArr,
+    yArr,
+    learningRate,
+    numEpochs
+):
+
+    w = 0.0
+    b = 0.0
+
+    n = len(xArr)
+
+    lossHistory = []
+
+    for epoch in range(numEpochs):
+
+        yPred = w * xArr + b
+
+        error = yArr - yPred
+
+        dw = (-2 / n) * np.sum(xArr * error)
+
+        db = (-2 / n) * np.sum(error)
+
+        # Update parameters
+        w = w - learningRate * dw
+
+        b = b - learningRate * db
+
+        # Recalculate loss
+        yPred = w * xArr + b
+
+        mse = np.mean((yArr - yPred) ** 2)
+
+        lossHistory.append(mse)
+
+    return w, b, lossHistory
+
+xArr = np.array([1, 2, 3, 4], dtype=float)
+
+yArr = np.array([5, 8, 12, 15], dtype=float)
+
+w, b, lossHistory = trainLinearRegression(
+    xArr,
+    yArr,
+    learningRate=0.01,
+    numEpochs=1000
+)
+
+print(&quot;Weight:&quot;, w)
+print(&quot;Bias:&quot;, b)
+print(&quot;Final MSE:&quot;, lossHistory[-1])
+
+plt.plot(lossHistory)
+
+plt.xlabel(&quot;Epoch&quot;)
+plt.ylabel(&quot;MSE&quot;)
+plt.title(&quot;Gradient Descent Loss&quot;)
+
+plt.show()
+</code></pre>
+<p dir="auto"><strong>Critical exam mistake:</strong> If you write <code dir="ltr">w = w + learningRate * dw</code>, you move in the wrong direction for gradient descent. This is explicitly tested in Assignment 02 and the debugging questions in Assignment 03.</p>
+<hr />
+<h1 dir="auto">28. Decision Trees - Gini Impurity</h1>
+<p dir="auto">Your Fall 2025 Q6 uses Gini, while Assignment 03 uses Entropy and Information Gain.</p>
+<h3 dir="auto">Gini formula</h3>
+<p dir="auto">\[
+Gini=1-\sum_{i=1}^{k}p_i^2
+\]</p>
+<h3 dir="auto">Weighted Gini</h3>
+<p dir="auto">\[
+Gini_{\text{split}}=
+\sum_{j=1}^{m}\frac{N_j}{N}Gini_j
+\]</p>
+<h2 dir="auto">Implementation from scratch</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+def calculateGini(labels):
+
+    total = len(labels)
+
+    if total == 0:
+        return 0
+
+    counts = {}
+
+    for label in labels:
+
+        counts[label] = counts.get(label, 0) + 1
+
+    impurity = 1
+
+    for count in counts.values():
+
+        probability = count / total
+
+        impurity -= probability ** 2
+
+    return impurity
+
+def calculateWeightedGini(groups):
+
+    total = sum(len(group) for group in groups)
+
+    weightedGini = 0
+
+    for group in groups:
+
+        if len(group) == 0:
+            continue
+
+        weight = len(group) / total
+
+        weightedGini += (
+            weight * calculateGini(group)
+        )
+
+    return weightedGini
+
+# Example
+parent = [
+    &quot;Yes&quot;, &quot;Yes&quot;, &quot;Yes&quot;, &quot;No&quot;, &quot;No&quot;, &quot;No&quot;
+]
+
+leftGroup = [&quot;Yes&quot;, &quot;Yes&quot;, &quot;Yes&quot;]
+
+rightGroup = [&quot;No&quot;, &quot;No&quot;, &quot;No&quot;]
+
+print(&quot;Parent Gini:&quot;, calculateGini(parent))
+
+print(
+    &quot;Split Gini:&quot;,
+    calculateWeightedGini([leftGroup, rightGroup])
+)
+</code></pre>
+<h2 dir="auto">29. Decision Trees - Entropy and Information Gain</h2>
+<h3 dir="auto">Entropy</h3>
+<p dir="auto">\[
+H(S)=-\sum_i p_i\log_2(p_i)
+\]</p>
+<h3 dir="auto">Information Gain</h3>
+<p dir="auto">\[
+IG=H(S)-H_{\text{weighted}}(S)
+\]</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import math
+
+def calculateEntropy(labels):
+
+    total = len(labels)
+
+    if total == 0:
+        return 0
+
+    counts = {}
+
+    for label in labels:
+
+        counts[label] = counts.get(label, 0) + 1
+
+    entropy = 0
+
+    for count in counts.values():
+
+        probability = count / total
+
+        entropy -= probability * math.log2(probability)
+
+    return entropy
+
+def calculateInformationGain(parent, groups):
+
+    parentEntropy = calculateEntropy(parent)
+
+    total = len(parent)
+
+    weightedEntropy = 0
+
+    for group in groups:
+
+        if len(group) == 0:
+            continue
+
+        weight = len(group) / total
+
+        weightedEntropy += (
+            weight * calculateEntropy(group)
+        )
+
+    return parentEntropy - weightedEntropy
+
+# Example
+parent = [
+    &quot;Yes&quot;, &quot;Yes&quot;, &quot;Yes&quot;, &quot;No&quot;, &quot;No&quot;, &quot;No&quot;
+]
+
+group1 = [&quot;Yes&quot;, &quot;Yes&quot;, &quot;Yes&quot;]
+
+group2 = [&quot;No&quot;, &quot;No&quot;, &quot;No&quot;]
+
+gain = calculateInformationGain(
+    parent,
+    [group1, group2]
+)
+
+print(&quot;Information Gain:&quot;, gain)
+</code></pre>
+<h2 dir="auto">30. Decision Tree - selecting the best feature</h2>
+<p dir="auto">This is a reusable pattern for the Assignment 03 KisanGrid problem.</p>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+def findBestFeature(dataset, features, targetIndex):
+
+    target = [
+        row[targetIndex]
+        for row in dataset
+    ]
+
+    parentEntropy = calculateEntropy(target)
+
+    bestFeature = None
+    bestGain = -1
+
+    for featureIndex, featureName in features.items():
+
+        groups = {}
+
+        for row in dataset:
+
+            featureValue = row[featureIndex]
+
+            if featureValue not in groups:
+
+                groups[featureValue] = []
+
+            groups[featureValue].append(
+                row[targetIndex]
+            )
+
+        gain = calculateInformationGain(
+            target,
+            list(groups.values())
+        )
+
+        print(featureName, gain)
+
+        if gain &gt; bestGain:
+
+            bestGain = gain
+            bestFeature = featureName
+
+    return bestFeature, bestGain
+</code></pre>
+<h2 dir="auto">31. Confusion Matrix and classification accuracy</h2>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+def calculateConfusionMatrix(actual, predicted):
+
+    TP = 0
+    TN = 0
+    FP = 0
+    FN = 0
+
+    for real, prediction in zip(actual, predicted):
+
+        if real == &quot;Yes&quot; and prediction == &quot;Yes&quot;:
+            TP += 1
+
+        elif real == &quot;No&quot; and prediction == &quot;No&quot;:
+            TN += 1
+
+        elif real == &quot;No&quot; and prediction == &quot;Yes&quot;:
+            FP += 1
+
+        elif real == &quot;Yes&quot; and prediction == &quot;No&quot;:
+            FN += 1
+
+    return TP, FP, FN, TN
+
+def calculateAccuracy(actual, predicted):
+
+    TP, FP, FN, TN = calculateConfusionMatrix(
+        actual,
+        predicted
+    )
+
+    total = TP + FP + FN + TN
+
+    if total == 0:
+        return 0
+
+    return ((TP + TN) / total) * 100
+
+actual = [&quot;Yes&quot;, &quot;No&quot;, &quot;Yes&quot;, &quot;No&quot;, &quot;Yes&quot;]
+
+predicted = [&quot;Yes&quot;, &quot;No&quot;, &quot;No&quot;, &quot;No&quot;, &quot;Yes&quot;]
+
+print(calculateConfusionMatrix(actual, predicted))
+
+print(calculateAccuracy(actual, predicted))
+</code></pre>
+<p dir="auto">The confusion matrix function returns TP, FP, FN, TN in that order. Keep that ordering consistent when interpreting results.</p>
+<hr />
+<h1 dir="auto">32. K-Means Clustering from scratch</h1>
+<p dir="auto">This is one of the most important topics because Assignment 02 Task 4 and Assignment 03 Task 4 both require manual convergence calculations and a working Python implementation.</p>
+<h3 dir="auto">K-Means workflow</h3>
+<p dir="auto"><strong>1. Initialize centroids</strong></p>
+<p dir="auto"><strong>2. Calculate distances</strong></p>
+<p dir="auto"><strong>3. Assign points to nearest centroid</strong></p>
+<p dir="auto"><strong>4. Update centroids using means</strong></p>
+<p dir="auto"><strong>5. Check convergence</strong></p>
+<p dir="auto">If no centroid changes, stop. Otherwise repeat.</p>
+<h3 dir="auto">Complete K-Means implementation</h3>
+<pre dir="ltr"><code dir="ltr" class="language-python">
+import numpy as np
+import matplotlib.pyplot as plt
+
+def calculateDistance(point, centroid):
+
+    return np.sum((point - centroid) ** 2)
+
+def runKMeans2D(dataPoints, initialCentroids):
+
+    centroids = np.array(
+        initialCentroids,
+        dtype=float
+    )
+
+    clusterAssignments = None
+
+    iteration = 0
+
+    while True:
+
+        iteration += 1
+
+        oldCentroids = centroids.copy()
+
+        clusterAssignments = []
+
+        # STEP 1: Assign each point
+        for point in dataPoints:
+
+            distances = []
+
+            for centroid in centroids:
+
+                distance = calculateDistance(
+                    point,
+                    centroid
+                )
+
+                distances.append(distance)
+
+            nearestCluster = np.argmin(distances)
+
+            clusterAssignments.append(nearestCluster)
+
+        clusterAssignments = np.array(clusterAssignments)
+
+        # STEP 2: Update centroids
+        newCentroids = []
+
+        for clusterIndex in range(len(centroids)):
+
+            clusterPoints = dataPoints[
+                clusterAssignments == clusterIndex
+            ]
+
+            if len(clusterPoints) &gt; 0:
+
+                newCentroid = np.mean(
+                    clusterPoints,
+                    axis=0
+                )
+
+            else:
+
+                newCentroid = centroids[clusterIndex]
+
+            newCentroids.append(newCentroid)
+
+        centroids = np.array(newCentroids)
+
+        # STEP 3: Calculate centroid shifts
+        shifts = np.sqrt(
+            np.sum((centroids - oldCentroids) ** 2, axis=1)
+        )
+
+        print(&quot;\nIteration:&quot;, iteration)
+
+        print(&quot;Assignments:&quot;, clusterAssignments)
+
+        print(&quot;Centroids:\n&quot;, centroids)
+
+        print(&quot;Centroid shifts:&quot;, shifts)
+
+        # STEP 4: Strict convergence
+        if np.allclose(
+            centroids,
+            oldCentroids,
+            atol=1e-10
+        ):
+
+            break
+
+    return centroids, clusterAssignments
+
+# Dataset
+dataPoints = np.array([
+    [2, 1],
+    [2, 3],
+    [5, 2],
+    [5, 4],
+    [8, 7],
+    [9, 6]
+], dtype=float)
+
+# Initial centroids
+initialCentroids = np.array([
+    [2, 1],
+    [5, 2],
+    [9, 6]
+], dtype=float)
+
+finalCentroids, assignments = runKMeans2D(
+    dataPoints,
+    initialCentroids
+)
+
+# Visualization
+for clusterIndex in range(len(finalCentroids)):
+
+    clusterPoints = dataPoints[
+        assignments == clusterIndex
+    ]
+
+    plt.scatter(
+        clusterPoints[:, 0],
+        clusterPoints[:, 1],
+        label=f&quot;Cluster {clusterIndex + 1}&quot;
+    )
+
+plt.scatter(
+    finalCentroids[:, 0],
+    finalCentroids[:, 1],
+    marker=&quot;X&quot;,
+    s=200,
+    color=&quot;black&quot;,
+    label=&quot;Centroids&quot;
+)
+
+plt.legend()
+
+plt.title(&quot;K-Means Clustering&quot;)
+
+plt.show()
+</code></pre>
+<p dir="auto"><strong>Convergence rule:</strong> It is not enough for a point to remain in its cluster during one iteration. The algorithm normally stops when the centroid positions stop changing, or when a specified tolerance is reached.</p>
+<p dir="auto">Also remember:</p>
+<ul dir="auto">
+<li>Empty clusters need special handling.</li>
+<li>Squared Euclidean distance and ordinary Euclidean distance give the same nearest-centroid assignment.</li>
+<li>Centroids are calculated using the mean of each cluster.</li>
+<li>K-Means is an unsupervised learning algorithm.</li>
+</ul>
+<hr />
+<h1 dir="auto">33. Exam debugging patterns</h1>
+<p dir="auto">Your previous final Q1 and Assignment 03 Task 3 specifically test finding errors in code. Memorize these common mistakes.</p>
+<table dir="auto">
+<thead>
+<tr>
+<th>Incorrect code</th>
+<th>Correct code</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="ltr">for x in range(list):</code></td>
+<td><code dir="ltr">for x in list:</code></td>
+</tr>
+<tr>
+<td><code dir="ltr">dict.keys</code></td>
+<td><code dir="ltr">dict.keys()</code></td>
+</tr>
+<tr>
+<td><code dir="ltr">if x = 10:</code></td>
+<td><code dir="ltr">if x == 10:</code></td>
+</tr>
+<tr>
+<td><code dir="ltr">self.method()</code> without <code dir="ltr">self</code> parameter</td>
+<td><code dir="ltr">def method(self):</code></td>
+</tr>
+<tr>
+<td><code dir="ltr">json.dump(data)</code></td>
+<td><code dir="ltr">json.dump(data, file)</code></td>
+</tr>
+<tr>
+<td>Serializing a set directly</td>
+<td>Convert set to list</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.insert(..., inplace=True)</code></td>
+<td><code dir="ltr">df.insert(...)</code></td>
+</tr>
+<tr>
+<td><code dir="ltr">w = w + lr * dw</code></td>
+<td><code dir="ltr">w = w - lr * dw</code></td>
+</tr>
+<tr>
+<td>Wrong number of <code dir="ltr">pd.cut</code> labels</td>
+<td>Labels = number of bins - 1</td>
+</tr>
+<tr>
+<td><code dir="ltr">df.drop(&quot;col&quot;)</code> expecting permanent deletion</td>
+<td>Use <code dir="ltr">inplace=True</code> or reassignment</td>
+</tr>
+<tr>
+<td><code dir="ltr">np.mean(arr, axis=0)</code> for row means</td>
+<td>Use <code dir="ltr">axis=1</code></td>
+</tr>
+<tr>
+<td><code dir="ltr">def method():</code> inside class when using <code dir="ltr">self</code></td>
+<td><code dir="ltr">def method(self):</code></td>
+</tr>
+</tbody>
+</table>
+<h1 dir="auto">34. Final exam coverage checklist</h1>
+<p dir="auto">Use this as your master revision checklist.</p>
+<p dir="auto"><strong>Your revision tracker</strong> (/ completed)</p>
+<p dir="auto">[Reset tracker]</p>
+<h1 dir="auto">35. My recommended priority order</h1>
+<p dir="auto">Based on the actual exam and assignments, these deserve the most practice time:</p>
+<table dir="auto">
+<thead>
+<tr>
+<th>Priority</th>
+<th>Topics</th>
+<th>Importance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Nested Python data + functions</td>
+<td>Very high</td>
+</tr>
+<tr>
+<td>2</td>
+<td>OOP Has-A + Is-A</td>
+<td>Very high</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Pandas cleaning + aggregation</td>
+<td>Very high</td>
+</tr>
+<tr>
+<td>4</td>
+<td>OLS + Gradient Descent</td>
+<td>Very high</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Decision Trees + Gini + Entropy</td>
+<td>Very high</td>
+</tr>
+<tr>
+<td>6</td>
+<td>K-Means from scratch</td>
+<td>Very high</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Matplotlib</td>
+<td>High</td>
+</tr>
+<tr>
+<td>8</td>
+<td>NumPy</td>
+<td>High</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Files, JSON and APIs</td>
+<td>High</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Debugging</td>
+<td>Very high</td>
+</tr>
+</tbody>
+</table>
+<p dir="auto"><strong>One final observation:</strong> Your Fall 2022025 paper is not simply a syntax examination. It asks you to design working programs from requirements. Your Fall 2026 assignments make that expectation even clearer: you must understand the algorithm, implement it, calculate results and sometimes visualize them.</p>
+<p dir="auto">The codebook above gives you the core patterns for the whole syllabus. Treat it as a reference, not something to memorize line by line. The most important ability is to combine these patterns when the examiner changes the dataset or requirements.</p>
+            
+        </div>
+    </div>
+    
+</div>
+    </div>
+
+
+    <script>
+        function toggleDarkMode(mode) {
+            const html = document.querySelector('html');
+            const isDarkMode = html.getAttribute('data-theme') === 'dark';
+            const newMode = mode || (isDarkMode ? 'light' : 'dark');
+            if (newMode !== 'dark' && newMode !== 'light') return;
+            html.setAttribute('data-theme', newMode);
+
+            const url = new URL(window.location);
+            url.searchParams.set('theme', newMode);
+            window.history.replaceState({}, '', url);
+        }
+        function toggleWidthMode(mode) {
+            const body = document.querySelector('body');
+            const widthToggleButton = document.querySelector('.width-toggle');
+            const isWide = body.getAttribute('data-width') === 'wide';
+            const newWidthMode = mode || (isWide ? 'narrow' : 'wide');
+            if (newWidthMode !== 'narrow' && newWidthMode !== 'wide') return;
+            body.setAttribute('data-width', newWidthMode);
+
+            const url = new URL(window.location);
+            url.searchParams.set('width', newWidthMode);
+            window.history.replaceState({}, '', url);
+
+            // Update the icon based on the current mode
+            const narrowIcon = widthToggleButton.querySelector('.narrow');
+            const expandIcon = widthToggleButton.querySelector('.expand');
+
+            if (newWidthMode === 'wide') {
+                expandIcon.style.display = "none";
+                narrowIcon.style.display = "block";
+            } else {
+                expandIcon.style.display = "block";
+                narrowIcon.style.display = "none";
+            }
+        }
+
+        const urlParams = new URLSearchParams(window.location.search);
+        const theme = urlParams.get('theme');
+        const width = urlParams.get('width');
+
+        if (theme) toggleDarkMode(theme);
+        if (width) toggleWidthMode(width);
+
+        document.querySelector('.toggle').addEventListener('click', () => toggleDarkMode());
+        document.querySelector('.width-toggle').addEventListener('click', () => toggleWidthMode());
+    </script>
+</body>
+
+</html>
